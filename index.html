@@ -1029,7 +1029,7 @@ async function init() {
     if (location.hash) handleHash();
     else navigateTo(catalog[0]?.file || 'ch07.md', 0);
 
-    fetch('search-index.json').then(r => r.json()).then(docs => {
+    loadReaderSearchDocuments().then(docs => {
       const enDocs = docs.filter(d => d.lang === 'en');
       const zhDocs = docs.filter(d => d.lang === 'zh');
 
@@ -3494,6 +3494,17 @@ function fitTranslatedImageOverlays(root, enableZoom = true) {
 })();
 
 /* DART_NAV_END */
+/* SEARCH_BUNDLE_START */
+async function loadReaderSearchDocuments(){
+ const manifest=await fetch('search-manifest.json').then(r=>{if(!r.ok)throw Error('搜索目录加载失败');return r.json()});
+ const chunks=new Array(manifest.parts.length);let next=0;
+ await Promise.all(Array.from({length:6},async()=>{while(next<manifest.parts.length){const i=next++,part=manifest.parts[i];
+ const packed=typeof DecompressionStream!=='undefined';const response=await fetch(packed?part.gzip:part.json);
+ if(!response.ok)throw Error('搜索分片加载失败');
+ chunks[i]=packed?await new Response(response.body.pipeThrough(new DecompressionStream('gzip'))).json():await response.json();
+ }}));return chunks.flat();
+}
+/* SEARCH_BUNDLE_END */
 init();
 </script>
 
