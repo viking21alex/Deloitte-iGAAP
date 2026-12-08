@@ -959,7 +959,7 @@
 <h3 data-block-id="s-f43c197d7fda9d89e5-b0474" data-translation-status="machine_translated" id="s-f43c197d7fda9d89e5-b0474">5.2 定义和一般原则</h3>
 <a id="SL453209959-425007"></a><h3 data-block-id="s-f43c197d7fda9d89e5-b0475" data-translation-status="machine_translated" id="s-f43c197d7fda9d89e5-b0475">5.2.1 稀释每股收益的计算公式</h3>
 <p data-block-id="s-f43c197d7fda9d89e5-b0476" data-translation-status="machine_translated" id="s-f43c197d7fda9d89e5-b0476">稀释每股收益的计算公式为：[<a href="IAS%7C%7C33.31">IAS 33:31</a>]</p>
-<p data-block-id="s-f43c197d7fda9d89e5-b0477" data-translation-status="pending" id="s-f43c197d7fda9d89e5-b0477"><img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-fd0dfecf6c2e263b7b31.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p data-block-id="s-f43c197d7fda9d89e5-b0477" data-translation-status="pending" id="s-f43c197d7fda9d89e5-b0477"><img alt="稀释每股收益计算公式：分子与分母各由基本每股收益加稀释性调整构成" data-translation-status="machine_translated" src="assets/zh/img-fd0dfecf6c2e263b7b31.svg"/></p>
 <p data-block-id="s-f43c197d7fda9d89e5-b0478" data-translation-status="machine_translated" id="s-f43c197d7fda9d89e5-b0478">潜在普通股是指可能赋予其持有者普通股权益的金融工具或其他合同。[<a href="IAS%7C%7C33.5">IAS 33:5</a>] 示例包括：[<a href="IAS%7C%7C33.7">IAS 33:7</a>]</p>
 <ul>
 <li data-block-id="s-f43c197d7fda9d89e5-b0479" data-translation-status="machine_translated" id="s-f43c197d7fda9d89e5-b0479">可转换为普通股的金融负债或权益工具，包括优先股；</li>
@@ -1169,7 +1169,7 @@
 <li data-block-id="s-f43c197d7fda9d89e5-b0584" data-translation-status="machine_translated" id="s-f43c197d7fda9d89e5-b0584">20X1年12月31日（以及全年）发行在外普通股为1,200,000股；以及</li>
 <li data-block-id="s-f43c197d7fda9d89e5-b0585" data-translation-status="machine_translated" id="s-f43c197d7fda9d89e5-b0585">除可转换债券外，X主体不存在任何潜在普通股。</li>
 </ul>
-<p data-block-id="s-f43c197d7fda9d89e5-b0586" data-translation-status="machine_translated" id="s-f43c197d7fda9d89e5-b0586">采用该方法，截至20X1年12月31日止年度的稀释每股收益计算如下：<img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-d70b7ed258795dfb51ea.png"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p data-block-id="s-f43c197d7fda9d89e5-b0586" data-translation-status="machine_translated" id="s-f43c197d7fda9d89e5-b0586">采用该方法，截至20X1年12月31日止年度的稀释每股收益计算如下：<img alt="稀释每股收益及可转换债券调整的计算示例" data-translation-status="machine_translated" src="assets/zh/img-d70b7ed258795dfb51ea.svg"/></p>
 <p data-block-id="s-f43c197d7fda9d89e5-b0587" data-translation-status="machine_translated" id="s-f43c197d7fda9d89e5-b0587">其他方法也可能可以接受。例如，稀释股份数量可采用报告期末的转换价格计算。</p>
 <h3 data-block-id="s-f43c197d7fda9d89e5-b0588" data-translation-status="machine_translated" id="s-f43c197d7fda9d89e5-b0588">5.4.4 以优先股交换普通股的期权</h3>
 <img alt="图示" data-translation-status="not_required" src="assets/en/img-5cc0519db8323765a0fd.svg" style="display:inline-block; vertical-align:middle; margin: 4px 0;" width="26"/>
@@ -3282,7 +3282,7 @@
 <h3 data-block-id="s-a49ab20391bb78db9d-b0008" data-translation-status="machine_translated" id="s-a49ab20391bb78db9d-b0008">5.2 定义和一般原则</h3>
 <a id="SL453209959-425007"></a><h3 data-block-id="s-a49ab20391bb78db9d-b0009" data-translation-status="machine_translated" id="s-a49ab20391bb78db9d-b0009">5.2.1 稀释每股收益的计算公式</h3>
 <p data-block-id="s-a49ab20391bb78db9d-b0010" data-translation-status="machine_translated" id="s-a49ab20391bb78db9d-b0010">稀释每股收益的计算公式为：[<a href="IAS%7C%7C33.31">IAS 33:31</a>]</p>
-<p data-block-id="s-a49ab20391bb78db9d-b0011" data-translation-status="pending" id="s-a49ab20391bb78db9d-b0011"><img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-fd0dfecf6c2e263b7b31.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p data-block-id="s-a49ab20391bb78db9d-b0011" data-translation-status="pending" id="s-a49ab20391bb78db9d-b0011"><img alt="稀释每股收益计算公式：分子与分母各由基本每股收益加稀释性调整构成" data-translation-status="machine_translated" src="assets/zh/img-fd0dfecf6c2e263b7b31.svg"/></p>
 <p data-block-id="s-a49ab20391bb78db9d-b0012" data-translation-status="machine_translated" id="s-a49ab20391bb78db9d-b0012">潜在普通股是指可能赋予其持有者普通股权益的金融工具或其他合同。[<a href="IAS%7C%7C33.5">IAS 33:5</a>] 示例包括：[<a href="IAS%7C%7C33.7">IAS 33:7</a>]</p>
 <ul>
 <li data-block-id="s-a49ab20391bb78db9d-b0013" data-translation-status="machine_translated" id="s-a49ab20391bb78db9d-b0013">可转换为普通股的金融负债或权益工具，包括优先股；</li>
@@ -3492,7 +3492,7 @@
 <li data-block-id="s-a49ab20391bb78db9d-b0118" data-translation-status="machine_translated" id="s-a49ab20391bb78db9d-b0118">20X1年12月31日（以及全年）发行在外普通股为1,200,000股；以及</li>
 <li data-block-id="s-a49ab20391bb78db9d-b0119" data-translation-status="machine_translated" id="s-a49ab20391bb78db9d-b0119">除可转换债券外，X主体不存在任何潜在普通股。</li>
 </ul>
-<p data-block-id="s-a49ab20391bb78db9d-b0120" data-translation-status="machine_translated" id="s-a49ab20391bb78db9d-b0120">采用该方法，截至20X1年12月31日止年度的稀释每股收益计算如下：<img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-d70b7ed258795dfb51ea.png"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p data-block-id="s-a49ab20391bb78db9d-b0120" data-translation-status="machine_translated" id="s-a49ab20391bb78db9d-b0120">采用该方法，截至20X1年12月31日止年度的稀释每股收益计算如下：<img alt="稀释每股收益及可转换债券调整的计算示例" data-translation-status="machine_translated" src="assets/zh/img-d70b7ed258795dfb51ea.svg"/></p>
 <p data-block-id="s-a49ab20391bb78db9d-b0121" data-translation-status="machine_translated" id="s-a49ab20391bb78db9d-b0121">其他方法也可能可以接受。例如，稀释股份数量可采用报告期末的转换价格计算。</p>
 <h3 data-block-id="s-a49ab20391bb78db9d-b0122" data-translation-status="machine_translated" id="s-a49ab20391bb78db9d-b0122">5.4.4 以优先股交换普通股的期权</h3>
 <img alt="图示" data-translation-status="not_required" src="assets/en/img-5cc0519db8323765a0fd.svg" style="display:inline-block; vertical-align:middle; margin: 4px 0;" width="26"/>

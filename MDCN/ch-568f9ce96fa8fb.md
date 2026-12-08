@@ -63,7 +63,7 @@
 </tr>
 </tbody></table>
 <p data-block-id="s-c3a15b94b5dd28026c-b0024" data-translation-status="machine_translated" id="s-c3a15b94b5dd28026c-b0024"><em>公允价值计量框架</em></p>
-<p data-block-id="s-c3a15b94b5dd28026c-b0025" data-translation-status="pending" id="s-c3a15b94b5dd28026c-b0025"><img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-c3478d3e81eb1b66e506.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p data-block-id="s-c3a15b94b5dd28026c-b0025" data-translation-status="pending" id="s-c3a15b94b5dd28026c-b0025"><img alt="公允价值计量的七个步骤：从确定计量单元到公允价值层次分类" data-translation-status="machine_translated" src="assets/zh/img-c3478d3e81eb1b66e506.svg"/></p>
 <h3 data-block-id="s-c3a15b94b5dd28026c-b0026" data-translation-status="machine_translated" id="s-c3a15b94b5dd28026c-b0026">2
 目标与范围</h3>
 <h3 data-block-id="s-c3a15b94b5dd28026c-b0027" data-translation-status="machine_translated" id="s-c3a15b94b5dd28026c-b0027">2.1
@@ -1671,7 +1671,7 @@ IFRS 13 对确定为已减值的以摊余成本计量的金融资产的适用</h
 </tr>
 </tbody></table>
 <p data-block-id="s-0e573a04ef67f794e3-b0023" data-translation-status="machine_translated" id="s-0e573a04ef67f794e3-b0023"><em>公允价值计量框架</em></p>
-<p data-block-id="s-0e573a04ef67f794e3-b0024" data-translation-status="pending" id="s-0e573a04ef67f794e3-b0024"><img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-c3478d3e81eb1b66e506.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p data-block-id="s-0e573a04ef67f794e3-b0024" data-translation-status="pending" id="s-0e573a04ef67f794e3-b0024"><img alt="公允价值计量的七个步骤：从确定计量单元到公允价值层次分类" data-translation-status="machine_translated" src="assets/zh/img-c3478d3e81eb1b66e506.svg"/></p>
 <p data-block-id="s-0e573a04ef67f794e3-b0025" data-translation-status="machine_translated" id="s-0e573a04ef67f794e3-b0025"><strong>保密及专有——仅供授权人员使用</strong></p>
 <p data-block-id="s-0e573a04ef67f794e3-b0026" data-translation-status="machine_translated" id="s-0e573a04ef67f794e3-b0026">版权所有 © 2026 Deloitte LLP。保留所有权利。</p>
 <p data-block-id="s-0e573a04ef67f794e3-b0027" data-translation-status="machine_translated" id="s-0e573a04ef67f794e3-b0027">本内容包含IFRS基金会的©材料和商标。保留所有权利。经IFRS基金会许可，由Deloitte UK复制。复制和使用权受到严格限制。欲了解更多关于IFRS基金会及其材料使用权的信息，请访问<a href="https://www.ifrs.org/">https://www.ifrs.org</a>。</p>

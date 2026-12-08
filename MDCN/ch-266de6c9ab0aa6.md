@@ -165,7 +165,7 @@ IFRS 17追溯应用的要求</h3>
 <a id="SL578577804-487161"></a><h3 data-block-id="s-d37993f710c37d0ea5-b0138" data-translation-status="machine_translated" id="s-d37993f710c37d0ea5-b0138">3.5.1 对无参与特征合同应用修改追溯法——概述</h3>
 <p data-block-id="s-d37993f710c37d0ea5-b0139" data-translation-status="pending" id="s-d37993f710c37d0ea5-b0139"><img alt="图示" data-translation-status="not_required" src="assets/en/img-e16a8f13b7ea33353af4.svg"/></p>
 <p data-block-id="s-d37993f710c37d0ea5-b0140" data-translation-status="machine_translated" id="s-d37993f710c37d0ea5-b0140">在过渡到 IFRS 17 之日计量保险合同组涉及估计该日的履约现金流量和 CSM。对追溯法的修改允许在过渡时估计 CSM 并确定保险财务收益和费用。应用修改追溯法在过渡时确定保险财务收益或费用的讨论见<a href="GUID-3AF8DB1A-C56F-4FFE-913C-AEEF81AA9412=1=en-US=.html#GUID-3AF8DB1A-C56F-4FFE-913C-AEEF81AA9412"><strong>第5节</strong></a>。</p>
-<p data-block-id="s-d37993f710c37d0ea5-b0141" data-translation-status="machine_translated" id="s-d37993f710c37d0ea5-b0141">过渡到修正追溯法时，非参与及间接参与合同CSM估计的应用可示例如下：<img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-65a728e0bc6bc5e76b1c.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p data-block-id="s-d37993f710c37d0ea5-b0141" data-translation-status="machine_translated" id="s-d37993f710c37d0ea5-b0141">过渡到修正追溯法时，非参与及间接参与合同CSM估计的应用可示例如下：<img alt="修改追溯法下估计履约现金流量、确定 CSM 或亏损部分并分摊的四步示意图" data-translation-status="machine_translated" src="assets/zh/img-65a728e0bc6bc5e76b1c.svg"/></p>
 <ol>
 <li data-block-id="s-d37993f710c37d0ea5-b0142" data-translation-status="machine_translated" id="s-d37993f710c37d0ea5-b0142">第一步是估计过渡日的履约现金流量（包括预期未来现金流量的现值和非金融风险的风险调整）。</li>
 <li><p class="reader-list-intro" data-block-id="s-d37993f710c37d0ea5-b0143" data-translation-status="machine_translated" id="s-d37993f710c37d0ea5-b0143">第二步是使用允许的修正追溯应用，估计该组初始确认日的履约现金流量。这涉及估计：</p><ul>
@@ -557,7 +557,7 @@ IFRS 17追溯应用的要求</h3>
 </ul>
 <p data-block-id="s-d37993f710c37d0ea5-b0352" data-translation-status="machine_translated" id="s-d37993f710c37d0ea5-b0352"><a href="IFRS%7C%7C17.C19">IFRS 17:C19(b)</a>的要求如下图所示。</p>
 <p data-block-id="s-d37993f710c37d0ea5-b0353" data-translation-status="machine_translated" id="s-d37993f710c37d0ea5-b0353"><strong>按年度组估计过渡日其他综合收益累计期初金额，适用<a href="IFRS%7C%7C17.C19">IFRS 17:C19(b)</a>中保险财务收益或费用的分拆列报</strong></p>
-<p data-block-id="s-d37993f710c37d0ea5-b0354" data-translation-status="pending" id="s-d37993f710c37d0ea5-b0354"><img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-d0dc6026a002b4fa1ac8.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p data-block-id="s-d37993f710c37d0ea5-b0354" data-translation-status="pending" id="s-d37993f710c37d0ea5-b0354"><img alt="修正追溯法下估计期初其他综合收益的步骤" data-translation-status="machine_translated" src="assets/zh/img-d0dc6026a002b4fa1ac8.svg"/></p>
 <h3 data-block-id="s-d37993f710c37d0ea5-b0355" data-translation-status="machine_translated" id="s-d37993f710c37d0ea5-b0355">6
 公允价值法</h3>
 <h3 data-block-id="s-d37993f710c37d0ea5-b0356" data-translation-status="machine_translated" id="s-d37993f710c37d0ea5-b0356">6.1
@@ -943,7 +943,7 @@ IFRS 17追溯应用的要求</h3>
 <a id="SL578577804-487161"></a><h3 data-block-id="s-93ee55b77bd06b2528-b0037" data-translation-status="machine_translated" id="s-93ee55b77bd06b2528-b0037">3.5.1 对无参与特征合同应用修改追溯法——概述</h3>
 <p data-block-id="s-93ee55b77bd06b2528-b0038" data-translation-status="pending" id="s-93ee55b77bd06b2528-b0038"><img alt="图示" data-translation-status="not_required" src="assets/en/img-e16a8f13b7ea33353af4.svg"/></p>
 <p data-block-id="s-93ee55b77bd06b2528-b0039" data-translation-status="machine_translated" id="s-93ee55b77bd06b2528-b0039">在过渡到 IFRS 17 之日计量保险合同组涉及估计该日的履约现金流量和 CSM。对追溯法的修改允许在过渡时估计 CSM 并确定保险财务收益和费用。应用修改追溯法在过渡时确定保险财务收益或费用的讨论见<a href="GUID-3AF8DB1A-C56F-4FFE-913C-AEEF81AA9412=1=en-US=.html#GUID-3AF8DB1A-C56F-4FFE-913C-AEEF81AA9412"><strong>第5节</strong></a>。</p>
-<p data-block-id="s-93ee55b77bd06b2528-b0040" data-translation-status="machine_translated" id="s-93ee55b77bd06b2528-b0040">过渡到修正追溯法时，非参与及间接参与合同CSM估计的应用可示例如下：<img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-65a728e0bc6bc5e76b1c.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p data-block-id="s-93ee55b77bd06b2528-b0040" data-translation-status="machine_translated" id="s-93ee55b77bd06b2528-b0040">过渡到修正追溯法时，非参与及间接参与合同CSM估计的应用可示例如下：<img alt="修改追溯法下估计履约现金流量、确定 CSM 或亏损部分并分摊的四步示意图" data-translation-status="machine_translated" src="assets/zh/img-65a728e0bc6bc5e76b1c.svg"/></p>
 <ol>
 <li data-block-id="s-93ee55b77bd06b2528-b0041" data-translation-status="machine_translated" id="s-93ee55b77bd06b2528-b0041">第一步是估计过渡日的履约现金流量（包括预期未来现金流量的现值和非金融风险的风险调整）。</li>
 <li><p class="reader-list-intro" data-block-id="s-93ee55b77bd06b2528-b0042" data-translation-status="machine_translated" id="s-93ee55b77bd06b2528-b0042">第二步是使用允许的修正追溯应用，估计该组初始确认日的履约现金流量。这涉及估计：</p><ul>
@@ -1351,7 +1351,7 @@ IFRS 17追溯应用的要求</h3>
 </ul>
 <p data-block-id="s-64c8e1b3996a961b70-b0035" data-translation-status="machine_translated" id="s-64c8e1b3996a961b70-b0035"><a href="IFRS%7C%7C17.C19">IFRS 17:C19(b)</a>的要求如下图所示。</p>
 <p data-block-id="s-64c8e1b3996a961b70-b0036" data-translation-status="machine_translated" id="s-64c8e1b3996a961b70-b0036"><strong>按年度组估计过渡日其他综合收益累计期初金额，适用<a href="IFRS%7C%7C17.C19">IFRS 17:C19(b)</a>中保险财务收益或费用的分拆列报</strong></p>
-<p data-block-id="s-64c8e1b3996a961b70-b0037" data-translation-status="pending" id="s-64c8e1b3996a961b70-b0037"><img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-d0dc6026a002b4fa1ac8.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p data-block-id="s-64c8e1b3996a961b70-b0037" data-translation-status="pending" id="s-64c8e1b3996a961b70-b0037"><img alt="修正追溯法下估计期初其他综合收益的步骤" data-translation-status="machine_translated" src="assets/zh/img-d0dc6026a002b4fa1ac8.svg"/></p>
 <p data-block-id="s-64c8e1b3996a961b70-b0038" data-translation-status="machine_translated" id="s-64c8e1b3996a961b70-b0038"><strong>保密及专有——仅供授权人员使用</strong></p>
 <p data-block-id="s-64c8e1b3996a961b70-b0039" data-translation-status="machine_translated" id="s-64c8e1b3996a961b70-b0039">版权所有 © 2026 Deloitte LLP。保留所有权利。</p>
 <p data-block-id="s-64c8e1b3996a961b70-b0040" data-translation-status="machine_translated" id="s-64c8e1b3996a961b70-b0040">本内容包含IFRS基金会的©材料和商标。保留所有权利。经IFRS基金会许可，由Deloitte UK复制。复制和使用权受到严格限制。欲了解更多关于IFRS基金会及其材料使用权的信息，请访问<a href="https://www.ifrs.org/">https://www.ifrs.org</a>。</p>

@@ -19517,11 +19517,11 @@
 <p data-block-id="s-0471d8e6e74621be77-b2980" data-translation-status="machine_translated" id="s-0471d8e6e74621be77-b2980">汇总风险敞口的现金流量可变性计算如下：</p>
 <ol>
 <li data-block-id="s-0471d8e6e74621be77-b2981" data-translation-status="machine_translated" id="s-0471d8e6e74621be77-b2981"><p>自汇总风险敞口的现金流量可变性被套期之时起（即第1期期末第二层套期关系开始时），固定利率外汇负债和交叉货币互换在套期期限内（即直至第4期期末）预期的所有现金流量均被列示并等同于单一混合固定票息率，以使总现值（以LC计）为零。该计算确定了单一混合固定票息率（参考利率），该利率在后续日期用作计量自套期关系开始以来汇总风险敞口现金流量可变性的参考点。该计算如下表所示：</p>
-<p><img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-4ebe70187b7754943911.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p><img alt="示例 2：汇总风险敞口现金流量可变性校准表，各列现值合计为零" data-translation-status="machine_translated" src="assets/zh/img-4ebe70187b7754943911.svg"/></p>
 <p>用于校准参考利率的名义金额与产生以LC计可变现金流量的汇总风险敞口的名义金额相同（LC1,200,000），后者与交叉货币互换中以LC计的可变利率部分的名义金额一致。由此得出的参考利率为5.6963%（通过迭代确定，使所有现金流量的现值总计为零）。</p>
 </li>
 <li data-block-id="s-0471d8e6e74621be77-b2982" data-translation-status="machine_translated" id="s-0471d8e6e74621be77-b2982"><p>在后续日期，汇总风险敞口的现金流量可变性通过与第1期期末建立的参考点进行比较来确定。为此，固定利率外汇负债和交叉货币互换在套期期限剩余期间（即自有效性计量日起直至第4期期末）预期的所有剩余现金流量均被更新（如适用）然后折现。此外，5.6963%的参考利率被应用于第1期期末用于校准该利率的名义金额（LC1,200,000），以在套期期限剩余期间生成一组现金流量，然后对该组现金流量也进行折现。所有这些现值的合计代表汇总风险敞口的现金流量可变性。该计算在第2期期末如下表所示：</p>
-<p><img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-df627e6a51e559e76f4b.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p><img alt="示例 2：第 2 期期末汇总风险敞口现金流量可变性计算表" data-translation-status="machine_translated" src="assets/zh/img-df627e6a51e559e76f4b.svg"/></p>
 </li>
 </ol>
 <p data-block-id="s-0471d8e6e74621be77-b2983" data-translation-status="machine_translated" id="s-0471d8e6e74621be77-b2983">利率和汇率的变动导致汇总风险敞口在第1期期末与第2期期末之间的现金流量可变性发生变动，其现值为LC(18,824)。<a href="#SL453281110-425035">14</a></p>
@@ -20330,11 +20330,11 @@
 <p data-block-id="s-0471d8e6e74621be77-b3102" data-translation-status="machine_translated" id="s-0471d8e6e74621be77-b3102">汇总风险敞口的价值变动计算如下：</p>
 <ol>
 <li data-block-id="s-0471d8e6e74621be77-b3103" data-translation-status="machine_translated" id="s-0471d8e6e74621be77-b3103"><p>在汇总风险敞口的价值变动被套期的时点（即第1期末第二层次关系的开始），对浮动利率外汇负债和交叉货币互换在套期期限内（即直至第4期末）预期产生的所有现金流量进行映射，并计算其在功能货币下的合并现值。此计算确定了在后续日期用作参考点的现值，以计量自套期关系开始以来汇总风险敞口的现值变动。此计算如下表所示：</p>
-<p><img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-2288f958673254daf3bc.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p><img alt="第 1 期期末汇总风险敞口现值计算表：外汇负债与交叉货币互换的现金流量及现值" data-translation-status="machine_translated" src="assets/zh/img-2288f958673254daf3bc.svg"/></p>
 <p>第1期末，浮动利率外汇负债和交叉货币互换在套期期限内预期产生的所有现金流量的现值为LC(1,242,310)。<a href="#SL453282092-425035">26</a></p>
 </li>
 <li data-block-id="s-0471d8e6e74621be77-b3104" data-translation-status="machine_translated" id="s-0471d8e6e74621be77-b3104"><p>在后续日期，汇总风险敞口的现值以与第1期末相同的方式确定，但针对套期期限的剩余部分。为此，对浮动利率外汇负债和交叉货币互换在套期期限剩余部分（即从有效性计量日至第4期末）预期产生的所有剩余现金流量进行更新（如适用），然后折现。这些现值的总和代表汇总风险敞口的现值。此计算在第2期末如下表所示：</p>
-<p><img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-a3bb48f0a859290a34db.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p><img alt="第 2 期期末汇总风险敞口现值计算表：外汇负债与交叉货币互换的现金流量及现值" data-translation-status="machine_translated" src="assets/zh/img-a3bb48f0a859290a34db.svg"/></p>
 <p>利率和汇率的变化导致第2期末汇总风险敞口的现值为LC(1,159,654)。因此，第1期末至第2期末之间汇总风险敞口现值的变动为收益LC82,656。<a href="#SL453282100-425035">27</a></p>
 </li>
 </ol>
@@ -40269,11 +40269,11 @@
 <p data-block-id="s-a8108d00999c467c8d-b0183" data-translation-status="machine_translated" id="s-a8108d00999c467c8d-b0183">汇总风险敞口的现金流量可变性计算如下：</p>
 <ol>
 <li data-block-id="s-a8108d00999c467c8d-b0184" data-translation-status="machine_translated" id="s-a8108d00999c467c8d-b0184"><p>自汇总风险敞口的现金流量可变性被套期之时起（即第1期期末第二层套期关系开始时），固定利率外汇负债和交叉货币互换在套期期限内（即直至第4期期末）预期的所有现金流量均被列示并等同于单一混合固定票息率，以使总现值（以LC计）为零。该计算确定了单一混合固定票息率（参考利率），该利率在后续日期用作计量自套期关系开始以来汇总风险敞口现金流量可变性的参考点。该计算如下表所示：</p>
-<p><img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-4ebe70187b7754943911.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p><img alt="示例 2：汇总风险敞口现金流量可变性校准表，各列现值合计为零" data-translation-status="machine_translated" src="assets/zh/img-4ebe70187b7754943911.svg"/></p>
 <p>用于校准参考利率的名义金额与产生以LC计可变现金流量的汇总风险敞口的名义金额相同（LC1,200,000），后者与交叉货币互换中以LC计的可变利率部分的名义金额一致。由此得出的参考利率为5.6963%（通过迭代确定，使所有现金流量的现值总计为零）。</p>
 </li>
 <li data-block-id="s-a8108d00999c467c8d-b0185" data-translation-status="machine_translated" id="s-a8108d00999c467c8d-b0185"><p>在后续日期，汇总风险敞口的现金流量可变性通过与第1期期末建立的参考点进行比较来确定。为此，固定利率外汇负债和交叉货币互换在套期期限剩余期间（即自有效性计量日起直至第4期期末）预期的所有剩余现金流量均被更新（如适用）然后折现。此外，5.6963%的参考利率被应用于第1期期末用于校准该利率的名义金额（LC1,200,000），以在套期期限剩余期间生成一组现金流量，然后对该组现金流量也进行折现。所有这些现值的合计代表汇总风险敞口的现金流量可变性。该计算在第2期期末如下表所示：</p>
-<p><img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-df627e6a51e559e76f4b.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p><img alt="示例 2：第 2 期期末汇总风险敞口现金流量可变性计算表" data-translation-status="machine_translated" src="assets/zh/img-df627e6a51e559e76f4b.svg"/></p>
 </li>
 </ol>
 <p data-block-id="s-a8108d00999c467c8d-b0186" data-translation-status="machine_translated" id="s-a8108d00999c467c8d-b0186">利率和汇率的变动导致汇总风险敞口在第1期期末与第2期期末之间的现金流量可变性发生变动，其现值为LC(18,824)。<a href="#SL453281110-425035">14</a></p>
@@ -41082,11 +41082,11 @@
 <p data-block-id="s-a8108d00999c467c8d-b0305" data-translation-status="machine_translated" id="s-a8108d00999c467c8d-b0305">汇总风险敞口的价值变动计算如下：</p>
 <ol>
 <li data-block-id="s-a8108d00999c467c8d-b0306" data-translation-status="machine_translated" id="s-a8108d00999c467c8d-b0306"><p>在汇总风险敞口的价值变动被套期的时点（即第1期末第二层次关系的开始），对浮动利率外汇负债和交叉货币互换在套期期限内（即直至第4期末）预期产生的所有现金流量进行映射，并计算其在功能货币下的合并现值。此计算确定了在后续日期用作参考点的现值，以计量自套期关系开始以来汇总风险敞口的现值变动。此计算如下表所示：</p>
-<p><img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-2288f958673254daf3bc.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p><img alt="第 1 期期末汇总风险敞口现值计算表：外汇负债与交叉货币互换的现金流量及现值" data-translation-status="machine_translated" src="assets/zh/img-2288f958673254daf3bc.svg"/></p>
 <p>第1期末，浮动利率外汇负债和交叉货币互换在套期期限内预期产生的所有现金流量的现值为LC(1,242,310)。<a href="#SL453282092-425035">26</a></p>
 </li>
 <li data-block-id="s-a8108d00999c467c8d-b0307" data-translation-status="machine_translated" id="s-a8108d00999c467c8d-b0307"><p>在后续日期，汇总风险敞口的现值以与第1期末相同的方式确定，但针对套期期限的剩余部分。为此，对浮动利率外汇负债和交叉货币互换在套期期限剩余部分（即从有效性计量日至第4期末）预期产生的所有剩余现金流量进行更新（如适用），然后折现。这些现值的总和代表汇总风险敞口的现值。此计算在第2期末如下表所示：</p>
-<p><img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-a3bb48f0a859290a34db.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p><img alt="第 2 期期末汇总风险敞口现值计算表：外汇负债与交叉货币互换的现金流量及现值" data-translation-status="machine_translated" src="assets/zh/img-a3bb48f0a859290a34db.svg"/></p>
 <p>利率和汇率的变化导致第2期末汇总风险敞口的现值为LC(1,159,654)。因此，第1期末至第2期末之间汇总风险敞口现值的变动为收益LC82,656。<a href="#SL453282100-425035">27</a></p>
 </li>
 </ol>

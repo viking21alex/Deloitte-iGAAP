@@ -1464,7 +1464,7 @@ IAS 1 的列报要求（适用于尚未采用 IFRS 18 的主体）</p>
 <p data-block-id="s-dcd0d81c7a94836318-b0643" data-translation-status="pending" id="s-dcd0d81c7a94836318-b0643"><img alt="图示" data-translation-status="not_required" src="assets/en/img-e16a8f13b7ea33353af4.svg"/></p>
 <p data-block-id="s-dcd0d81c7a94836318-b0644" data-translation-status="machine_translated" id="s-dcd0d81c7a94836318-b0644">主体可以选择会计政策，将当期的全部保险财务收益或费用在损益中列示，或者在损益和其他综合收益（OCI）之间进行拆分。在考虑保险财务收益或费用的列报选择时，主体应考虑其持有的金融资产组合所适用的会计政策，前提是这些金融资产在经济上对保险合同负债进行对冲或为其提供回报。理事会认为，要完全消除保险合同的财务收益或费用列报与被视为为其提供支持的金融资产之间的会计错配，唯一的方法是要求对两者采用相同的当前价值计量，并将所有财务收益或费用计入损益。［<a href="IFRS%7C%7C17.BC48">IFRS 17:BC48</a>］理事会没有采用这一可能要求资产按公允价值计量（而现行国际财务报告会计准则可能不允许）的路径，而是允许主体选择将部分保险财务收益或费用在其他综合收益中列示，而非全部计入损益。当为支持保险负债而持有的债券按 IFRS 9 以公允价值计量且其变动计入其他综合收益（FVTOCI）时，该会计政策可能具有吸引力；但如果这些债券以公允价值计量且其变动计入损益（FVTPL），则不具有吸引力。</p>
 <p data-block-id="s-dcd0d81c7a94836318-b0645" data-translation-status="machine_translated" id="s-dcd0d81c7a94836318-b0645">当主体选择拆分保险财务收益或费用总额时，在损益中确认保险财务收益或费用的基础如下图所示。</p>
-<p data-block-id="s-dcd0d81c7a94836318-b0646" data-translation-status="pending" id="s-dcd0d81c7a94836318-b0646"><img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-6e7025133db687a88b28.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p data-block-id="s-dcd0d81c7a94836318-b0646" data-translation-status="pending" id="s-dcd0d81c7a94836318-b0646"><img alt="确定列报保险财务收益或费用所采用金额的决策流程" data-translation-status="machine_translated" src="assets/zh/img-6e7025133db687a88b28.svg"/></p>
 <p data-block-id="s-dcd0d81c7a94836318-b0647" data-translation-status="machine_translated" id="s-dcd0d81c7a94836318-b0647"><a href="IFRS%7C%7C17.88">IFRS 17:88</a>与<a href="IFRS%7C%7C17.89">IFRS 17:89</a>之间的差异源于：对于直接分红合同，除非主体持有基础项目，否则不会产生会计错配。</p>
 <p data-block-id="s-dcd0d81c7a94836318-b0648" data-translation-status="machine_translated" id="s-dcd0d81c7a94836318-b0648">将保险财务收益或费用拆分，使部分在损益中确认、部分在其他综合收益中确认的会计政策选择，可在每个投资组合层面分别作出。在评估每个保险合同组合的适当会计政策时，主体应考虑为该组合持有的资产，以及在应用<a href="IAS%7C%7C8.13">IAS 8:13</a>中的指引时这些资产如何进行会计处理。［<a href="IFRS%7C%7C17.B129">IFRS 17:B129</a>］</p>
 <p data-block-id="s-dcd0d81c7a94836318-b0649" data-translation-status="pending" id="s-dcd0d81c7a94836318-b0649"><img alt="图示" data-translation-status="not_required" src="assets/en/img-e16a8f13b7ea33353af4.svg"/></p>
@@ -1539,13 +1539,13 @@ IAS 1 的列报要求（适用于尚未采用 IFRS 18 的主体）</p>
 <li data-block-id="s-dcd0d81c7a94836318-b0708" data-translation-status="machine_translated" id="s-dcd0d81c7a94836318-b0708">恒定因子K乘以直至到期日的预期贷记利率的乘积，等于计量时点合同组账面金额的预期变动。</li>
 </ul>
 <p data-block-id="s-dcd0d81c7a94836318-b0709" data-translation-status="machine_translated" id="s-dcd0d81c7a94836318-b0709">该等式可用数学表示为：</p>
-<p data-block-id="s-dcd0d81c7a94836318-b0710" data-translation-status="pending" id="s-dcd0d81c7a94836318-b0710"><img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-a465cdaa05a7f9b95654.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p data-block-id="s-dcd0d81c7a94836318-b0710" data-translation-status="pending" id="s-dcd0d81c7a94836318-b0710"><img alt="按贷记利率系统分摊保险财务损益时恒定因子 K 的计算公式" data-translation-status="machine_translated" src="assets/zh/img-a465cdaa05a7f9b95654.svg"/></p>
 <p data-block-id="s-dcd0d81c7a94836318-b0711" data-translation-status="machine_translated" id="s-dcd0d81c7a94836318-b0711">其中：</p>
 <p data-block-id="s-dcd0d81c7a94836318-b0712" data-translation-status="machine_translated" id="s-dcd0d81c7a94836318-b0712">t = 期间</p>
 <p data-block-id="s-dcd0d81c7a94836318-b0713" data-translation-status="machine_translated" id="s-dcd0d81c7a94836318-b0713">t0 = 计量日</p>
 <p data-block-id="s-dcd0d81c7a94836318-b0714" data-translation-status="machine_translated" id="s-dcd0d81c7a94836318-b0714">T = 最终到期期间</p>
 <p data-block-id="s-dcd0d81c7a94836318-b0715" data-translation-status="machine_translated" id="s-dcd0d81c7a94836318-b0715">rt = 第 t 期的预期入账利率</p>
-<p data-block-id="s-dcd0d81c7a94836318-b0716" data-translation-status="pending" id="s-dcd0d81c7a94836318-b0716"><img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-fb9bbb277233f1233537.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p data-block-id="s-dcd0d81c7a94836318-b0716" data-translation-status="pending" id="s-dcd0d81c7a94836318-b0716"><img alt="预期贷记利率连乘积的含义及其展开表示式" data-translation-status="machine_translated" src="assets/zh/img-fb9bbb277233f1233537.svg"/></p>
 <p data-block-id="s-dcd0d81c7a94836318-b0717" data-translation-status="pending" id="s-dcd0d81c7a94836318-b0717"><img alt="图示" data-translation-status="not_required" src="assets/en/img-5cc0519db8323765a0fd.svg"/></p>
 <p data-block-id="s-dcd0d81c7a94836318-b0718" data-translation-status="machine_translated" id="s-dcd0d81c7a94836318-b0718">2.3.2.4-1 当预期保险财务收益或费用的系统化分摊以入账利率为基础时计算常数因子——示例</p>
 <p data-block-id="s-dcd0d81c7a94836318-b0719" data-translation-status="machine_translated" id="s-dcd0d81c7a94836318-b0719"><a href="IFRS%7C%7C17.B132">IFRS 17:B132(a)(ii)</a></p>
@@ -1554,9 +1554,9 @@ IAS 1 的列报要求（适用于尚未采用 IFRS 18 的主体）</p>
 <p data-block-id="s-dcd0d81c7a94836318-b0722" data-translation-status="machine_translated" id="s-dcd0d81c7a94836318-b0722">距到期的时间为四年。</p>
 <p data-block-id="s-dcd0d81c7a94836318-b0723" data-translation-status="machine_translated" id="s-dcd0d81c7a94836318-b0723">预期入账利率为：第 1 年和第 2 年均为百分之五，第 3 年为百分之四，第 4 年为百分之三。</p>
 <p data-block-id="s-dcd0d81c7a94836318-b0724" data-translation-status="machine_translated" id="s-dcd0d81c7a94836318-b0724">未来四年内未来现金流量的预期变化为 1.2，计算如下：</p>
-<p data-block-id="s-dcd0d81c7a94836318-b0725" data-translation-status="pending" id="s-dcd0d81c7a94836318-b0725"><img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-af6576dffb4d2f4acb07.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p data-block-id="s-dcd0d81c7a94836318-b0725" data-translation-status="pending" id="s-dcd0d81c7a94836318-b0725"><img alt="预期未来最终现金流出与预期现金流量现值之比的计算公式" data-translation-status="machine_translated" src="assets/zh/img-af6576dffb4d2f4acb07.svg"/></p>
 <p data-block-id="s-dcd0d81c7a94836318-b0726" data-translation-status="machine_translated" id="s-dcd0d81c7a94836318-b0726">第 1 年至第 4 年预期入账利率的乘积为 1.18，计算如下：</p>
-<p data-block-id="s-dcd0d81c7a94836318-b0727" data-translation-status="pending" id="s-dcd0d81c7a94836318-b0727"><img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-6b2a6d9468880a291f57.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p data-block-id="s-dcd0d81c7a94836318-b0727" data-translation-status="pending" id="s-dcd0d81c7a94836318-b0727"><img alt="连乘计算公式" data-translation-status="not_required" src="assets/en/img-6b2a6d9468880a291f57.gif"/></p>
 <p data-block-id="s-dcd0d81c7a94836318-b0728" data-translation-status="machine_translated" id="s-dcd0d81c7a94836318-b0728">用于调整每个入账利率所需的常数因子 K 计算如下：</p>
 <p data-block-id="s-dcd0d81c7a94836318-b0729" data-translation-status="machine_translated" id="s-dcd0d81c7a94836318-b0729">(1.2 / 1.18) ^ (1⁄4) = 1.004</p>
 <p data-block-id="s-dcd0d81c7a94836318-b0730" data-translation-status="machine_translated" id="s-dcd0d81c7a94836318-b0730">因此 (1.05 * 1.004) * (1.05 * 1.004) * (1.04 * 1.004) * (1.03 * 1.004) = 1.2</p>
@@ -3450,7 +3450,7 @@ IAS 1 的列报要求（适用于尚未采用 IFRS 18 的主体）</p>
 <p data-block-id="s-3a2ecdaf3347059e27-b0532" data-translation-status="pending" id="s-3a2ecdaf3347059e27-b0532"><img alt="图示" data-translation-status="not_required" src="assets/en/img-e16a8f13b7ea33353af4.svg"/></p>
 <p data-block-id="s-3a2ecdaf3347059e27-b0533" data-translation-status="machine_translated" id="s-3a2ecdaf3347059e27-b0533">主体可以选择会计政策，将当期的全部保险财务收益或费用在损益中列示，或者在损益和其他综合收益（OCI）之间进行拆分。在考虑保险财务收益或费用的列报选择时，主体应考虑其持有的金融资产组合所适用的会计政策，前提是这些金融资产在经济上对保险合同负债进行对冲或为其提供回报。理事会认为，要完全消除保险合同的财务收益或费用列报与被视为为其提供支持的金融资产之间的会计错配，唯一的方法是要求对两者采用相同的当前价值计量，并将所有财务收益或费用计入损益。［<a href="IFRS%7C%7C17.BC48">IFRS 17:BC48</a>］理事会没有采用这一可能要求资产按公允价值计量（而现行国际财务报告会计准则可能不允许）的路径，而是允许主体选择将部分保险财务收益或费用在其他综合收益中列示，而非全部计入损益。当为支持保险负债而持有的债券按 IFRS 9 以公允价值计量且其变动计入其他综合收益（FVTOCI）时，该会计政策可能具有吸引力；但如果这些债券以公允价值计量且其变动计入损益（FVTPL），则不具有吸引力。</p>
 <p data-block-id="s-3a2ecdaf3347059e27-b0534" data-translation-status="machine_translated" id="s-3a2ecdaf3347059e27-b0534">当主体选择拆分保险财务收益或费用总额时，在损益中确认保险财务收益或费用的基础如下图所示。</p>
-<p data-block-id="s-3a2ecdaf3347059e27-b0535" data-translation-status="pending" id="s-3a2ecdaf3347059e27-b0535"><img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-6e7025133db687a88b28.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p data-block-id="s-3a2ecdaf3347059e27-b0535" data-translation-status="pending" id="s-3a2ecdaf3347059e27-b0535"><img alt="确定列报保险财务收益或费用所采用金额的决策流程" data-translation-status="machine_translated" src="assets/zh/img-6e7025133db687a88b28.svg"/></p>
 <p data-block-id="s-3a2ecdaf3347059e27-b0536" data-translation-status="machine_translated" id="s-3a2ecdaf3347059e27-b0536"><a href="IFRS%7C%7C17.88">IFRS 17:88</a>与<a href="IFRS%7C%7C17.89">IFRS 17:89</a>之间的差异源于：对于直接分红合同，除非主体持有基础项目，否则不会产生会计错配。</p>
 <p data-block-id="s-3a2ecdaf3347059e27-b0537" data-translation-status="machine_translated" id="s-3a2ecdaf3347059e27-b0537">将保险财务收益或费用拆分，使部分在损益中确认、部分在其他综合收益中确认的会计政策选择，可在每个投资组合层面分别作出。在评估每个保险合同组合的适当会计政策时，主体应考虑为该组合持有的资产，以及在应用<a href="IAS%7C%7C8.13">IAS 8:13</a>中的指引时这些资产如何进行会计处理。［<a href="IFRS%7C%7C17.B129">IFRS 17:B129</a>］</p>
 <p data-block-id="s-3a2ecdaf3347059e27-b0538" data-translation-status="pending" id="s-3a2ecdaf3347059e27-b0538"><img alt="图示" data-translation-status="not_required" src="assets/en/img-e16a8f13b7ea33353af4.svg"/></p>
@@ -3525,13 +3525,13 @@ IAS 1 的列报要求（适用于尚未采用 IFRS 18 的主体）</p>
 <li data-block-id="s-3a2ecdaf3347059e27-b0597" data-translation-status="machine_translated" id="s-3a2ecdaf3347059e27-b0597">恒定因子K乘以直至到期日的预期贷记利率的乘积，等于计量时点合同组账面金额的预期变动。</li>
 </ul>
 <p data-block-id="s-3a2ecdaf3347059e27-b0598" data-translation-status="machine_translated" id="s-3a2ecdaf3347059e27-b0598">该等式可用数学表示为：</p>
-<p data-block-id="s-3a2ecdaf3347059e27-b0599" data-translation-status="pending" id="s-3a2ecdaf3347059e27-b0599"><img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-a465cdaa05a7f9b95654.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p data-block-id="s-3a2ecdaf3347059e27-b0599" data-translation-status="pending" id="s-3a2ecdaf3347059e27-b0599"><img alt="按贷记利率系统分摊保险财务损益时恒定因子 K 的计算公式" data-translation-status="machine_translated" src="assets/zh/img-a465cdaa05a7f9b95654.svg"/></p>
 <p data-block-id="s-3a2ecdaf3347059e27-b0600" data-translation-status="machine_translated" id="s-3a2ecdaf3347059e27-b0600">其中：</p>
 <p data-block-id="s-3a2ecdaf3347059e27-b0601" data-translation-status="machine_translated" id="s-3a2ecdaf3347059e27-b0601">t = 期间</p>
 <p data-block-id="s-3a2ecdaf3347059e27-b0602" data-translation-status="machine_translated" id="s-3a2ecdaf3347059e27-b0602">t0 = 计量日</p>
 <p data-block-id="s-3a2ecdaf3347059e27-b0603" data-translation-status="machine_translated" id="s-3a2ecdaf3347059e27-b0603">T = 最终到期期间</p>
 <p data-block-id="s-3a2ecdaf3347059e27-b0604" data-translation-status="machine_translated" id="s-3a2ecdaf3347059e27-b0604">rt = 第 t 期的预期入账利率</p>
-<p data-block-id="s-3a2ecdaf3347059e27-b0605" data-translation-status="pending" id="s-3a2ecdaf3347059e27-b0605"><img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-fb9bbb277233f1233537.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p data-block-id="s-3a2ecdaf3347059e27-b0605" data-translation-status="pending" id="s-3a2ecdaf3347059e27-b0605"><img alt="预期贷记利率连乘积的含义及其展开表示式" data-translation-status="machine_translated" src="assets/zh/img-fb9bbb277233f1233537.svg"/></p>
 <p data-block-id="s-3a2ecdaf3347059e27-b0606" data-translation-status="pending" id="s-3a2ecdaf3347059e27-b0606"><img alt="图示" data-translation-status="not_required" src="assets/en/img-5cc0519db8323765a0fd.svg"/></p>
 <p data-block-id="s-3a2ecdaf3347059e27-b0607" data-translation-status="machine_translated" id="s-3a2ecdaf3347059e27-b0607">2.3.2.4-1 当预期保险财务收益或费用的系统化分摊以入账利率为基础时计算常数因子——示例</p>
 <p data-block-id="s-3a2ecdaf3347059e27-b0608" data-translation-status="machine_translated" id="s-3a2ecdaf3347059e27-b0608"><a href="IFRS%7C%7C17.B132">IFRS 17:B132(a)(ii)</a></p>
@@ -3540,9 +3540,9 @@ IAS 1 的列报要求（适用于尚未采用 IFRS 18 的主体）</p>
 <p data-block-id="s-3a2ecdaf3347059e27-b0611" data-translation-status="machine_translated" id="s-3a2ecdaf3347059e27-b0611">距到期的时间为四年。</p>
 <p data-block-id="s-3a2ecdaf3347059e27-b0612" data-translation-status="machine_translated" id="s-3a2ecdaf3347059e27-b0612">预期入账利率为：第 1 年和第 2 年均为百分之五，第 3 年为百分之四，第 4 年为百分之三。</p>
 <p data-block-id="s-3a2ecdaf3347059e27-b0613" data-translation-status="machine_translated" id="s-3a2ecdaf3347059e27-b0613">未来四年内未来现金流量的预期变化为 1.2，计算如下：</p>
-<p data-block-id="s-3a2ecdaf3347059e27-b0614" data-translation-status="pending" id="s-3a2ecdaf3347059e27-b0614"><img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-af6576dffb4d2f4acb07.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p data-block-id="s-3a2ecdaf3347059e27-b0614" data-translation-status="pending" id="s-3a2ecdaf3347059e27-b0614"><img alt="预期未来最终现金流出与预期现金流量现值之比的计算公式" data-translation-status="machine_translated" src="assets/zh/img-af6576dffb4d2f4acb07.svg"/></p>
 <p data-block-id="s-3a2ecdaf3347059e27-b0615" data-translation-status="machine_translated" id="s-3a2ecdaf3347059e27-b0615">第 1 年至第 4 年预期入账利率的乘积为 1.18，计算如下：</p>
-<p data-block-id="s-3a2ecdaf3347059e27-b0616" data-translation-status="pending" id="s-3a2ecdaf3347059e27-b0616"><img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-6b2a6d9468880a291f57.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p data-block-id="s-3a2ecdaf3347059e27-b0616" data-translation-status="pending" id="s-3a2ecdaf3347059e27-b0616"><img alt="连乘计算公式" data-translation-status="not_required" src="assets/en/img-6b2a6d9468880a291f57.gif"/></p>
 <p data-block-id="s-3a2ecdaf3347059e27-b0617" data-translation-status="machine_translated" id="s-3a2ecdaf3347059e27-b0617">用于调整每个入账利率所需的常数因子 K 计算如下：</p>
 <p data-block-id="s-3a2ecdaf3347059e27-b0618" data-translation-status="machine_translated" id="s-3a2ecdaf3347059e27-b0618">(1.2 / 1.18) ^ (1⁄4) = 1.004</p>
 <p data-block-id="s-3a2ecdaf3347059e27-b0619" data-translation-status="machine_translated" id="s-3a2ecdaf3347059e27-b0619">因此 (1.05 * 1.004) * (1.05 * 1.004) * (1.04 * 1.004) * (1.03 * 1.004) = 1.2</p>

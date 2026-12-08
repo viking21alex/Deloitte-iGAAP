@@ -280,7 +280,7 @@
 <p data-block-id="s-cc6ed5ba1f55b81ee0-b0119" data-translation-status="machine_translated" id="s-cc6ed5ba1f55b81ee0-b0119">因此，符合IAS 39下财务担保合同定义的某项工具，也符合IFRS 4下保险合同的定义（债务人未能付款的风险是特定于合同一方的非金融变量）。</p>
 <p data-block-id="s-cc6ed5ba1f55b81ee0-b0120" data-translation-status="machine_translated" id="s-cc6ed5ba1f55b81ee0-b0120">在那些有限情况下，当某项工具不符合IAS 39中财务担保合同的狭义定义但符合保险合同的定义时，要求按照IFRS 4进行会计处理。</p>
 <p data-block-id="s-cc6ed5ba1f55b81ee0-b0121" data-translation-status="machine_translated" id="s-cc6ed5ba1f55b81ee0-b0121">既不符合IAS 39中财务担保合同定义、也不符合IFRS 4中保险合同定义的财务担保，属于IAS 39范围内的衍生工具。</p>
-<p data-block-id="s-cc6ed5ba1f55b81ee0-b0122" data-translation-status="machine_translated" id="s-cc6ed5ba1f55b81ee0-b0122">以下决策树总结了已发行财务担保的一般处理方式。<img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-90c35b5608768a26abd3.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p data-block-id="s-cc6ed5ba1f55b81ee0-b0122" data-translation-status="machine_translated" id="s-cc6ed5ba1f55b81ee0-b0122">以下决策树总结了已发行财务担保的一般处理方式。<img alt="已发行财务担保合同是否适用 IAS 39 的决策树" data-translation-status="machine_translated" src="assets/zh/img-90c35b5608768a26abd3.svg"/></p>
 <h3 data-block-id="s-cc6ed5ba1f55b81ee0-b0123" data-translation-status="machine_translated" id="s-cc6ed5ba1f55b81ee0-b0123">2.3.3.1
 财务担保合同——示例</h3>
 <p data-block-id="s-cc6ed5ba1f55b81ee0-b0124" data-translation-status="pending" id="s-cc6ed5ba1f55b81ee0-b0124"><img alt="图示" data-translation-status="not_required" src="assets/en/img-5cc0519db8323765a0fd.svg"/></p>
@@ -576,7 +576,7 @@
 <p data-block-id="s-cc6ed5ba1f55b81ee0-b0325" data-translation-status="machine_translated" id="s-cc6ed5ba1f55b81ee0-b0325">2.5.5-3 要求对每份合约整体进行评估</p>
 <p data-block-id="s-cc6ed5ba1f55b81ee0-b0326" data-translation-status="machine_translated" id="s-cc6ed5ba1f55b81ee0-b0326"><a href="static_IAS%7C%7C39.5">IAS 39:5</a></p>
 <p data-block-id="s-cc6ed5ba1f55b81ee0-b0327" data-translation-status="machine_translated" id="s-cc6ed5ba1f55b81ee0-b0327">每份合约必须整体评估。例如，主体可能拥有一份100单位的合约，但其预期使用要求仅为80单位。主体打算对其正常经营过程中不需要的合约部分进行净额结算。此类部分净额结算可以通过不同方式实现（例如，签订一份20单位的抵销合约，或提取全部100单位并立即出售20单位）。整份合约属于《国际会计准则第39号》的范围，因为无法主张整份合约符合主体的预期使用要求。</p>
-<p data-block-id="s-cc6ed5ba1f55b81ee0-b0328" data-translation-status="machine_translated" id="s-cc6ed5ba1f55b81ee0-b0328">以下决策树说明了如何评估购买或出售非金融项目的合同是否属于 IAS 32、IAS 39 和 IFRS 7 的范围。<img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-7fb7f52e4b1764e3626d.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p data-block-id="s-cc6ed5ba1f55b81ee0-b0328" data-translation-status="machine_translated" id="s-cc6ed5ba1f55b81ee0-b0328">以下决策树说明了如何评估购买或出售非金融项目的合同是否属于 IAS 32、IAS 39 和 IFRS 7 的范围。<img alt="购买或出售非金融项目合同适用范围的决策树" data-translation-status="machine_translated" src="assets/zh/img-7fb7f52e4b1764e3626d.svg"/></p>
 <p data-block-id="s-cc6ed5ba1f55b81ee0-b0329" data-translation-status="pending" id="s-cc6ed5ba1f55b81ee0-b0329"><img alt="图示" data-translation-status="not_required" src="assets/en/img-5cc0519db8323765a0fd.svg"/></p>
 <p data-block-id="s-cc6ed5ba1f55b81ee0-b0330" data-translation-status="machine_translated" id="s-cc6ed5ba1f55b81ee0-b0330">2.5.5-4 对集团内可能因不同原因而订立的条款类似合同的“自用豁免”评估</p>
 <p data-block-id="s-cc6ed5ba1f55b81ee0-b0331" data-translation-status="machine_translated" id="s-cc6ed5ba1f55b81ee0-b0331"><a href="static_IAS%7C%7C39.5">IAS 39:5</a></p>
@@ -706,7 +706,7 @@ IAS 39的其他范围排除</h3>
 <li data-block-id="s-cc6ed5ba1f55b81ee0-b0439" data-translation-status="machine_translated" id="s-cc6ed5ba1f55b81ee0-b0439">根据IAS 37确定的金额；以及</li>
 <li data-block-id="s-cc6ed5ba1f55b81ee0-b0440" data-translation-status="machine_translated" id="s-cc6ed5ba1f55b81ee0-b0440">初始确认金额减去（在适当情况下）按照IFRS 15原则确认的累计收入金额。</li>
 </ol>
-<p data-block-id="s-cc6ed5ba1f55b81ee0-b0441" data-translation-status="pending" id="s-cc6ed5ba1f55b81ee0-b0441"><img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-3cc3da580f3291411c42.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p data-block-id="s-cc6ed5ba1f55b81ee0-b0441" data-translation-status="pending" id="s-cc6ed5ba1f55b81ee0-b0441"><img alt="贷款承诺是否属于 IAS 39 范围的决策树" data-translation-status="machine_translated" src="assets/zh/img-3cc3da580f3291411c42.svg"/></p>
 <p data-block-id="s-cc6ed5ba1f55b81ee0-b0442" data-translation-status="pending" id="s-cc6ed5ba1f55b81ee0-b0442">【待翻译】<em>【待翻译】</em>【待翻译】<a href="GUID-70B98F22-4BBA-44A8-9C96-35F0F9D0C033=2=en-US=.html#SL453370667-425048"><strong>2.2</strong>【待翻译】<strong>【待翻译】</strong> <strong>【待翻译】</strong></a>.</p>
 <p data-block-id="s-cc6ed5ba1f55b81ee0-b0443" data-translation-status="machine_translated" id="s-cc6ed5ba1f55b81ee0-b0443">上述贷款承诺的范围排除同样适用于持有人（借款人）和签发人（贷款人）。如果贷款承诺不在IAS 39的范围内，签发人应根据IAS 37对其进行会计处理，并根据IFRS 15对不构成贷款实际利率组成部分的费用进行会计处理。所有已发行的贷款承诺均适用IAS 39的终止确认规定，无论其是否根据IAS 39进行会计处理。</p>
 <p data-block-id="s-cc6ed5ba1f55b81ee0-b0444" data-translation-status="pending" id="s-cc6ed5ba1f55b81ee0-b0444">【待翻译】<a href="static_IAS%7C%7C39.4">【待翻译】</a>【待翻译】<a href="static_IAS%7C%7C39.AG8B">【待翻译】</a>【待翻译】<a href="3_84237#SL200279086-84237">【待翻译】</a>【待翻译】<a href="GUID-34453AE5-00C0-4F4D-8B7A-1E3F0FA54C5C=3=en-US=.html#SL453363853-425046"><strong>4.1.3</strong>【待翻译】<strong>【待翻译】</strong> <strong>【待翻译】</strong></a>).</p>
@@ -1028,7 +1028,7 @@ IAS 39的其他范围排除</h3>
 <p data-block-id="s-757350ba54f7b941e5-b0101" data-translation-status="machine_translated" id="s-757350ba54f7b941e5-b0101">因此，符合IAS 39下财务担保合同定义的某项工具，也符合IFRS 4下保险合同的定义（债务人未能付款的风险是特定于合同一方的非金融变量）。</p>
 <p data-block-id="s-757350ba54f7b941e5-b0102" data-translation-status="machine_translated" id="s-757350ba54f7b941e5-b0102">在那些有限情况下，当某项工具不符合IAS 39中财务担保合同的狭义定义但符合保险合同的定义时，要求按照IFRS 4进行会计处理。</p>
 <p data-block-id="s-757350ba54f7b941e5-b0103" data-translation-status="machine_translated" id="s-757350ba54f7b941e5-b0103">既不符合IAS 39中财务担保合同定义、也不符合IFRS 4中保险合同定义的财务担保，属于IAS 39范围内的衍生工具。</p>
-<p data-block-id="s-757350ba54f7b941e5-b0104" data-translation-status="machine_translated" id="s-757350ba54f7b941e5-b0104">以下决策树总结了已发行财务担保的一般处理方式。<img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-90c35b5608768a26abd3.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p data-block-id="s-757350ba54f7b941e5-b0104" data-translation-status="machine_translated" id="s-757350ba54f7b941e5-b0104">以下决策树总结了已发行财务担保的一般处理方式。<img alt="已发行财务担保合同是否适用 IAS 39 的决策树" data-translation-status="machine_translated" src="assets/zh/img-90c35b5608768a26abd3.svg"/></p>
 <h3 data-block-id="s-757350ba54f7b941e5-b0105" data-translation-status="machine_translated" id="s-757350ba54f7b941e5-b0105">2.3.3.1
 财务担保合同——示例</h3>
 <p data-block-id="s-757350ba54f7b941e5-b0106" data-translation-status="pending" id="s-757350ba54f7b941e5-b0106"><img alt="图示" data-translation-status="not_required" src="assets/en/img-5cc0519db8323765a0fd.svg"/></p>
@@ -1324,7 +1324,7 @@ IAS 39的其他范围排除</h3>
 <p data-block-id="s-757350ba54f7b941e5-b0307" data-translation-status="machine_translated" id="s-757350ba54f7b941e5-b0307">2.5.5-3 要求对每份合约整体进行评估</p>
 <p data-block-id="s-757350ba54f7b941e5-b0308" data-translation-status="machine_translated" id="s-757350ba54f7b941e5-b0308"><a href="static_IAS%7C%7C39.5">IAS 39:5</a></p>
 <p data-block-id="s-757350ba54f7b941e5-b0309" data-translation-status="machine_translated" id="s-757350ba54f7b941e5-b0309">每份合约必须整体评估。例如，主体可能拥有一份100单位的合约，但其预期使用要求仅为80单位。主体打算对其正常经营过程中不需要的合约部分进行净额结算。此类部分净额结算可以通过不同方式实现（例如，签订一份20单位的抵销合约，或提取全部100单位并立即出售20单位）。整份合约属于《国际会计准则第39号》的范围，因为无法主张整份合约符合主体的预期使用要求。</p>
-<p data-block-id="s-757350ba54f7b941e5-b0310" data-translation-status="machine_translated" id="s-757350ba54f7b941e5-b0310">以下决策树说明了如何评估购买或出售非金融项目的合同是否属于 IAS 32、IAS 39 和 IFRS 7 的范围。<img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-7fb7f52e4b1764e3626d.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p data-block-id="s-757350ba54f7b941e5-b0310" data-translation-status="machine_translated" id="s-757350ba54f7b941e5-b0310">以下决策树说明了如何评估购买或出售非金融项目的合同是否属于 IAS 32、IAS 39 和 IFRS 7 的范围。<img alt="购买或出售非金融项目合同适用范围的决策树" data-translation-status="machine_translated" src="assets/zh/img-7fb7f52e4b1764e3626d.svg"/></p>
 <p data-block-id="s-757350ba54f7b941e5-b0311" data-translation-status="pending" id="s-757350ba54f7b941e5-b0311"><img alt="图示" data-translation-status="not_required" src="assets/en/img-5cc0519db8323765a0fd.svg"/></p>
 <p data-block-id="s-757350ba54f7b941e5-b0312" data-translation-status="machine_translated" id="s-757350ba54f7b941e5-b0312">2.5.5-4 对集团内可能因不同原因而订立的条款类似合同的“自用豁免”评估</p>
 <p data-block-id="s-757350ba54f7b941e5-b0313" data-translation-status="machine_translated" id="s-757350ba54f7b941e5-b0313"><a href="static_IAS%7C%7C39.5">IAS 39:5</a></p>
@@ -1462,7 +1462,7 @@ IAS 39的其他范围排除</h3>
 <li data-block-id="s-96a3dea0b9dcecd06b-b0071" data-translation-status="machine_translated" id="s-96a3dea0b9dcecd06b-b0071">根据IAS 37确定的金额；以及</li>
 <li data-block-id="s-96a3dea0b9dcecd06b-b0072" data-translation-status="machine_translated" id="s-96a3dea0b9dcecd06b-b0072">初始确认金额减去（在适当情况下）按照IFRS 15原则确认的累计收入金额。</li>
 </ol>
-<p data-block-id="s-96a3dea0b9dcecd06b-b0073" data-translation-status="pending" id="s-96a3dea0b9dcecd06b-b0073"><img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-3cc3da580f3291411c42.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p data-block-id="s-96a3dea0b9dcecd06b-b0073" data-translation-status="pending" id="s-96a3dea0b9dcecd06b-b0073"><img alt="贷款承诺是否属于 IAS 39 范围的决策树" data-translation-status="machine_translated" src="assets/zh/img-3cc3da580f3291411c42.svg"/></p>
 <p data-block-id="s-96a3dea0b9dcecd06b-b0074" data-translation-status="pending" id="s-96a3dea0b9dcecd06b-b0074">【待翻译】<em>【待翻译】</em>【待翻译】<a href="GUID-70B98F22-4BBA-44A8-9C96-35F0F9D0C033=2=en-US=.html#SL453370667-425048"><strong>2.2</strong>【待翻译】<strong>【待翻译】</strong> <strong>【待翻译】</strong></a>.</p>
 <p data-block-id="s-96a3dea0b9dcecd06b-b0075" data-translation-status="machine_translated" id="s-96a3dea0b9dcecd06b-b0075">上述贷款承诺的范围排除同样适用于持有人（借款人）和签发人（贷款人）。如果贷款承诺不在IAS 39的范围内，签发人应根据IAS 37对其进行会计处理，并根据IFRS 15对不构成贷款实际利率组成部分的费用进行会计处理。所有已发行的贷款承诺均适用IAS 39的终止确认规定，无论其是否根据IAS 39进行会计处理。</p>
 <p data-block-id="s-96a3dea0b9dcecd06b-b0076" data-translation-status="pending" id="s-96a3dea0b9dcecd06b-b0076">【待翻译】<a href="static_IAS%7C%7C39.4">【待翻译】</a>【待翻译】<a href="static_IAS%7C%7C39.AG8B">【待翻译】</a>【待翻译】<a href="3_84237#SL200279086-84237">【待翻译】</a>【待翻译】<a href="GUID-34453AE5-00C0-4F4D-8B7A-1E3F0FA54C5C=3=en-US=.html#SL453363853-425046"><strong>4.1.3</strong>【待翻译】<strong>【待翻译】</strong> <strong>【待翻译】</strong></a>).</p>

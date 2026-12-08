@@ -623,7 +623,7 @@
 <li data-block-id="s-9dc7e8360695fec389-b0350" data-translation-status="machine_translated" id="s-9dc7e8360695fec389-b0350">未使用税务亏损的结转；以及</li>
 <li data-block-id="s-9dc7e8360695fec389-b0351" data-translation-status="machine_translated" id="s-9dc7e8360695fec389-b0351">未使用税务抵免的结转。</li>
 </ul>
-<p data-block-id="s-9dc7e8360695fec389-b0352" data-translation-status="machine_translated" id="s-9dc7e8360695fec389-b0352">递延税务资产和负债采用以下公式计算。<img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-9565f281714dd01ee912.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p data-block-id="s-9dc7e8360695fec389-b0352" data-translation-status="machine_translated" id="s-9dc7e8360695fec389-b0352">递延税务资产和负债采用以下公式计算。<img alt="暂时性差异与递延所得税" data-translation-status="machine_translated" src="assets/zh/img-9565f281714dd01ee912.svg"/></p>
 <p data-block-id="s-9dc7e8360695fec389-b0353" data-translation-status="machine_translated" id="s-9dc7e8360695fec389-b0353">因此，递延所得税的确认依赖两个核心概念：</p>
 <ul>
 <li data-block-id="s-9dc7e8360695fec389-b0354" data-translation-status="machine_translated" id="s-9dc7e8360695fec389-b0354">计税基础（定义见<a href="#SL453124704-424989"><strong>4.2.1</strong></a>）；以及</li>
@@ -692,7 +692,7 @@
 <p data-block-id="s-9dc7e8360695fec389-b0405" data-translation-status="machine_translated" id="s-9dc7e8360695fec389-b0405"><a href="IAS%7C%7C12.8">IAS 12:8</a></p>
 <p data-block-id="s-9dc7e8360695fec389-b0406" data-translation-status="machine_translated" id="s-9dc7e8360695fec389-b0406">当负债按其账面价值结算不会产生所得税影响时，该负债的计税基础等于其账面价值。这适用于以下情形：交易没有所得税影响（例如，计提不可税前扣除的罚款和罚金），或者会计影响和所得税影响发生在同一期间（例如，计提的工资在确认费用的同时允许税前扣除）。</p>
 <p data-block-id="s-9dc7e8360695fec389-b0407" data-translation-status="machine_translated" id="s-9dc7e8360695fec389-b0407"><a href="IAS%7C%7C12.8">IAS 12:8</a> 包含负债计税基础计算的示例。</p>
-<p data-block-id="s-9dc7e8360695fec389-b0408" data-translation-status="machine_translated" id="s-9dc7e8360695fec389-b0408">对于预收收入，负债的计税基础为负债的账面价值减去已征税（或永不征税）且因此未来不会征税的已收收入部分。<img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-e77f6b32ef3d65ed909e.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p data-block-id="s-9dc7e8360695fec389-b0408" data-translation-status="machine_translated" id="s-9dc7e8360695fec389-b0408">对于预收收入，负债的计税基础为负债的账面价值减去已征税（或永不征税）且因此未来不会征税的已收收入部分。<img alt="预收收入的相关负债计税基础" data-translation-status="machine_translated" src="assets/zh/img-e77f6b32ef3d65ed909e.svg"/></p>
 <img alt="图示" data-translation-status="not_required" src="assets/en/img-5cc0519db8323765a0fd.svg" style="display:inline-block; vertical-align:middle; margin: 4px 0;" width="26"/>
 <p data-block-id="s-9dc7e8360695fec389-b0409" data-translation-status="machine_translated" id="s-9dc7e8360695fec389-b0409">4.2.3-3 预收收入的计税基础——示例</p>
 <p data-block-id="s-9dc7e8360695fec389-b0410" data-translation-status="machine_translated" id="s-9dc7e8360695fec389-b0410"><a href="IAS%7C%7C12.8">IAS 12:8</a></p>
@@ -1227,7 +1227,7 @@
 <p data-block-id="s-9dc7e8360695fec389-b0699" data-translation-status="machine_translated" id="s-9dc7e8360695fec389-b0699">根据适用的税法，在非企业合并且既不影响会计利润也不影响应纳税利润的交易中初始确认一项资产和一项负债时，可能产生等额应纳税暂时性差异和可抵扣暂时性差异。例如，主体在租赁开始日适用IFRS 16时，确认租赁负债及相应使用权资产，即可能产生此类差异。根据2021年5月对IAS 12的修订，主体需要确认相关的递延所得税资产和负债，其中任何递延所得税资产的确认均须符合IAS 12中的可收回性标准。</p>
 <p data-block-id="s-9dc7e8360695fec389-b0700" data-translation-status="machine_translated" id="s-9dc7e8360695fec389-b0700">以下流程图说明了初始确认豁免规则。</p>
 <p data-block-id="s-9dc7e8360695fec389-b0701" data-translation-status="machine_translated" id="s-9dc7e8360695fec389-b0701"><strong>资产或负债初始确认时产生的暂时性差异</strong></p>
-<p data-block-id="s-9dc7e8360695fec389-b0702" data-translation-status="pending" id="s-9dc7e8360695fec389-b0702"><img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-38c1850a084eb4f05ffe.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p data-block-id="s-9dc7e8360695fec389-b0702" data-translation-status="pending" id="s-9dc7e8360695fec389-b0702"><img alt="递延所得税初始确认豁免的判断（含等额暂时性差异测试）" data-translation-status="machine_translated" src="assets/zh/img-38c1850a084eb4f05ffe.svg"/></p>
 <p data-block-id="s-9dc7e8360695fec389-b0703" data-translation-status="machine_translated" id="s-9dc7e8360695fec389-b0703">IAS 12给出的一个例子是，某项资产的折旧不能在应纳税利润中扣除。假设主体拟通过使用收回该资产的价值，则该资产的计税基础为零。因此，在初始确认时产生一项等于该资产成本的应纳税暂时性差异。然而，该准则不允许确认递延所得税负债，因为该资产的初始确认并非企业合并的组成部分，既不影响会计利润也不影响应纳税利润，且不产生等额应纳税暂时性差异和可抵扣暂时性差异。此外，该资产计提折旧也不会导致确认递延所得税。</p>
 <p data-block-id="s-9dc7e8360695fec389-b0704" data-translation-status="machine_translated" id="s-9dc7e8360695fec389-b0704">禁止确认的依据是，如果确认一项递延所得税负债，则等额金额将必须计入财务状况表中资产的账面价值，或在初始确认日计入损益，而这将使财务报表"透明度降低"。[<a href="IAS%7C%7C12.22">IAS 12:22(c)</a>] 该例外基于务实考虑以及避免所讨论的特定财务报表影响的意愿，而非任何特定概念基础。该例外在对资产的部分或全部初始支出不允许税前扣除的司法管辖区具有特定影响。</p>
 <p data-block-id="s-9dc7e8360695fec389-b0705" data-translation-status="machine_translated" id="s-9dc7e8360695fec389-b0705">一项并非企业合并的交易可能导致初始确认一项资产和一项负债，且在交易发生时既不影响会计利润也不影响应税利润。例如，在租赁开始日，承租人通常确认一项租赁负债，并将相应金额作为使用权资产成本的一部分。取决于适用的税法，在此类交易中初始确认资产和负债时可能产生相等的应纳税暂时性差异和可抵扣暂时性差异。<a href="IAS%7C%7C12.15">IAS 12:15</a> 和 <a href="IAS%7C%7C12.24">24</a> 提供的豁免不适用于此类暂时性差异，主体应确认由此产生的任何递延所得税负债和资产。[<a href="IAS%7C%7C12.22A">IAS 12:22A</a>]</p>
@@ -1260,7 +1260,7 @@
 </ul>
 <p data-block-id="s-9dc7e8360695fec389-b0725" data-translation-status="machine_translated" id="s-9dc7e8360695fec389-b0725">IAS 12 禁止在其他任何情况下对资产或负债的初始确认确认递延所得税。[<a href="IAS%7C%7C12.22">IAS 12:22</a>] 以下流程图说明了这些规则。</p>
 <p data-block-id="s-9dc7e8360695fec389-b0726" data-translation-status="machine_translated" id="s-9dc7e8360695fec389-b0726"><strong>资产或负债初始确认时产生的暂时性差异</strong></p>
-<p data-block-id="s-9dc7e8360695fec389-b0727" data-translation-status="pending" id="s-9dc7e8360695fec389-b0727"><img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-42dc6a719ca3d3139846.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p data-block-id="s-9dc7e8360695fec389-b0727" data-translation-status="pending" id="s-9dc7e8360695fec389-b0727"><img alt="递延所得税初始确认豁免的判断" data-translation-status="machine_translated" src="assets/zh/img-42dc6a719ca3d3139846.svg"/></p>
 <p data-block-id="s-9dc7e8360695fec389-b0728" data-translation-status="machine_translated" id="s-9dc7e8360695fec389-b0728">IAS 12 给出的一个例子是，某项资产的折旧不能在应纳税利润中扣除。假设主体打算通过使用收回该资产的价值，则该资产的计税基础为零。因此，在初始确认时产生等于资产成本的应纳税暂时性差异。然而，该准则不允许确认递延所得税负债，因为资产的初始确认不是企业合并的一部分，并且不影响会计利润或应纳税利润。此外，因资产折旧不确认递延所得税。</p>
 <p data-block-id="s-9dc7e8360695fec389-b0729" data-translation-status="machine_translated" id="s-9dc7e8360695fec389-b0729">禁止确认的依据是，如果确认一项递延所得税负债，则等额金额将必须计入财务状况表中资产的账面价值，或在初始确认日计入损益，而这将使财务报表"透明度降低"。[<a href="IAS%7C%7C12.22">IAS 12:22(c)</a>] 该例外基于务实考虑以及避免所讨论的特定财务报表影响的意愿，而非任何特定概念基础。该例外在对资产的部分或全部初始支出不允许税前扣除的司法管辖区具有特定影响。</p>
 <a id="SL453125563-424989"></a><h3 data-block-id="s-9dc7e8360695fec389-b0730" data-translation-status="machine_translated" id="s-9dc7e8360695fec389-b0730">4.4.6.2 初始确认豁免的应用</h3>
@@ -2146,8 +2146,8 @@
 <p data-block-id="s-9dc7e8360695fec389-b1049" data-translation-status="machine_translated" id="s-9dc7e8360695fec389-b1049">在某些司法管辖区，指数化减免仅在出售时可用，且不影响可用于税务折旧的计税基础。因此，如果资产的预期收回方式（以及由此产生的与资产相关的递延所得税）基于使用，则不应考虑指数化减免。</p>
 <a id="SL453126644-424989"></a><h3 data-block-id="s-9dc7e8360695fec389-b1050" data-translation-status="machine_translated" id="s-9dc7e8360695fec389-b1050">4.5 递延所得税资产和负债的计量</h3>
 <h3 data-block-id="s-9dc7e8360695fec389-b1051" data-translation-status="machine_translated" id="s-9dc7e8360695fec389-b1051">4.5.1 递延所得税资产和负债的计算</h3>
-<p data-block-id="s-9dc7e8360695fec389-b1052" data-translation-status="machine_translated" id="s-9dc7e8360695fec389-b1052">为计算递延所得税资产或负债的金额，以下公式可能有用。<img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-23ebbe2e2600bb0f1e1e.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
-<p data-block-id="s-9dc7e8360695fec389-b1053" data-translation-status="machine_translated" id="s-9dc7e8360695fec389-b1053">递延所得税资产也可能产生于结转的未使用税务亏损和税收抵免。这些递延所得税资产的计算如下。<img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-dac68d147b1de37988e0.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p data-block-id="s-9dc7e8360695fec389-b1052" data-translation-status="machine_translated" id="s-9dc7e8360695fec389-b1052">为计算递延所得税资产或负债的金额，以下公式可能有用。<img alt="由暂时性差异计算递延所得税" data-translation-status="machine_translated" src="assets/zh/img-23ebbe2e2600bb0f1e1e.svg"/></p>
+<p data-block-id="s-9dc7e8360695fec389-b1053" data-translation-status="machine_translated" id="s-9dc7e8360695fec389-b1053">递延所得税资产也可能产生于结转的未使用税务亏损和税收抵免。这些递延所得税资产的计算如下。<img alt="由未利用税务亏损或税款抵免计算递延所得税资产" data-translation-status="machine_translated" src="assets/zh/img-dac68d147b1de37988e0.svg"/></p>
 <p data-block-id="s-9dc7e8360695fec389-b1054" data-translation-status="machine_translated" id="s-9dc7e8360695fec389-b1054">因此，一个重要考虑是应使用何种税率。这在<a href="#SL453126656-424989"><strong>4.5.2</strong></a>中讨论。</p>
 <a id="SL453126656-424989"></a><h3 data-block-id="s-9dc7e8360695fec389-b1055" data-translation-status="machine_translated" id="s-9dc7e8360695fec389-b1055">4.5.2 税率和法律</h3>
 <h3 data-block-id="s-9dc7e8360695fec389-b1056" data-translation-status="machine_translated" id="s-9dc7e8360695fec389-b1056">4.5.2.1 税率和法律——一般规定</h3>
@@ -5051,7 +5051,7 @@
 <p data-block-id="s-9dc7e8360695fec389-b2144" data-translation-status="machine_translated" id="s-9dc7e8360695fec389-b2144">5.13-3 由兄弟子公司缴纳的支柱二补足税——示例</p>
 <p data-block-id="s-9dc7e8360695fec389-b2145" data-translation-status="machine_translated" id="s-9dc7e8360695fec389-b2145"><a href="IAS%7C%7C12.4A">IAS 12:4A</a></p>
 <p data-block-id="s-9dc7e8360695fec389-b2146" data-translation-status="machine_translated" id="s-9dc7e8360695fec389-b2146">主体P是一家母公司，具有以下集团结构。</p>
-<p data-block-id="s-9dc7e8360695fec389-b2147" data-translation-status="pending" id="s-9dc7e8360695fec389-b2147"><img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-582161c073895aa7a831.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p data-block-id="s-9dc7e8360695fec389-b2147" data-translation-status="pending" id="s-9dc7e8360695fec389-b2147"><img alt="主体 P、X 和 Y 及各自的司法管辖区" data-translation-status="machine_translated" src="assets/zh/img-582161c073895aa7a831.svg"/></p>
 <p data-block-id="s-9dc7e8360695fec389-b2148" data-translation-status="machine_translated" id="s-9dc7e8360695fec389-b2148">主体P在尚未颁布支柱二立法的主管辖区P经营。主体X和主体Y是主体P的两家全资子公司。</p>
 <ul>
 <li data-block-id="s-9dc7e8360695fec389-b2149" data-translation-status="machine_translated" id="s-9dc7e8360695fec389-b2149">主体X在尚未颁布支柱二立法的低税管辖区经营。截至20X1年12月31日止年度，主体X的应纳税利润为CU100，其有效税率为10%。</li>
@@ -6190,7 +6190,7 @@
 <li data-block-id="s-edb0047b41367fa114-b0008" data-translation-status="machine_translated" id="s-edb0047b41367fa114-b0008">未使用税务亏损的结转；以及</li>
 <li data-block-id="s-edb0047b41367fa114-b0009" data-translation-status="machine_translated" id="s-edb0047b41367fa114-b0009">未使用税务抵免的结转。</li>
 </ul>
-<p data-block-id="s-edb0047b41367fa114-b0010" data-translation-status="machine_translated" id="s-edb0047b41367fa114-b0010">递延税务资产和负债采用以下公式计算。<img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-9565f281714dd01ee912.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p data-block-id="s-edb0047b41367fa114-b0010" data-translation-status="machine_translated" id="s-edb0047b41367fa114-b0010">递延税务资产和负债采用以下公式计算。<img alt="暂时性差异与递延所得税" data-translation-status="machine_translated" src="assets/zh/img-9565f281714dd01ee912.svg"/></p>
 <p data-block-id="s-edb0047b41367fa114-b0011" data-translation-status="machine_translated" id="s-edb0047b41367fa114-b0011">因此，递延所得税的确认依赖两个核心概念：</p>
 <ul>
 <li data-block-id="s-edb0047b41367fa114-b0012" data-translation-status="machine_translated" id="s-edb0047b41367fa114-b0012">计税基础（定义见<a href="#SL453124704-424989"><strong>4.2.1</strong></a>）；以及</li>
@@ -6259,7 +6259,7 @@
 <p data-block-id="s-edb0047b41367fa114-b0063" data-translation-status="machine_translated" id="s-edb0047b41367fa114-b0063"><a href="IAS%7C%7C12.8">IAS 12:8</a></p>
 <p data-block-id="s-edb0047b41367fa114-b0064" data-translation-status="machine_translated" id="s-edb0047b41367fa114-b0064">当负债按其账面价值结算不会产生所得税影响时，该负债的计税基础等于其账面价值。这适用于以下情形：交易没有所得税影响（例如，计提不可税前扣除的罚款和罚金），或者会计影响和所得税影响发生在同一期间（例如，计提的工资在确认费用的同时允许税前扣除）。</p>
 <p data-block-id="s-edb0047b41367fa114-b0065" data-translation-status="machine_translated" id="s-edb0047b41367fa114-b0065"><a href="IAS%7C%7C12.8">IAS 12:8</a> 包含负债计税基础计算的示例。</p>
-<p data-block-id="s-edb0047b41367fa114-b0066" data-translation-status="machine_translated" id="s-edb0047b41367fa114-b0066">对于预收收入，负债的计税基础为负债的账面价值减去已征税（或永不征税）且因此未来不会征税的已收收入部分。<img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-e77f6b32ef3d65ed909e.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p data-block-id="s-edb0047b41367fa114-b0066" data-translation-status="machine_translated" id="s-edb0047b41367fa114-b0066">对于预收收入，负债的计税基础为负债的账面价值减去已征税（或永不征税）且因此未来不会征税的已收收入部分。<img alt="预收收入的相关负债计税基础" data-translation-status="machine_translated" src="assets/zh/img-e77f6b32ef3d65ed909e.svg"/></p>
 <img alt="图示" data-translation-status="not_required" src="assets/en/img-5cc0519db8323765a0fd.svg" style="display:inline-block; vertical-align:middle; margin: 4px 0;" width="26"/>
 <p data-block-id="s-edb0047b41367fa114-b0067" data-translation-status="machine_translated" id="s-edb0047b41367fa114-b0067">4.2.3-3 预收收入的计税基础——示例</p>
 <p data-block-id="s-edb0047b41367fa114-b0068" data-translation-status="machine_translated" id="s-edb0047b41367fa114-b0068"><a href="IAS%7C%7C12.8">IAS 12:8</a></p>
@@ -6794,7 +6794,7 @@
 <p data-block-id="s-edb0047b41367fa114-b0357" data-translation-status="machine_translated" id="s-edb0047b41367fa114-b0357">根据适用的税法，在非企业合并且既不影响会计利润也不影响应纳税利润的交易中初始确认一项资产和一项负债时，可能产生等额应纳税暂时性差异和可抵扣暂时性差异。例如，主体在租赁开始日适用IFRS 16时，确认租赁负债及相应使用权资产，即可能产生此类差异。根据2021年5月对IAS 12的修订，主体需要确认相关的递延所得税资产和负债，其中任何递延所得税资产的确认均须符合IAS 12中的可收回性标准。</p>
 <p data-block-id="s-edb0047b41367fa114-b0358" data-translation-status="machine_translated" id="s-edb0047b41367fa114-b0358">以下流程图说明了初始确认豁免规则。</p>
 <p data-block-id="s-edb0047b41367fa114-b0359" data-translation-status="machine_translated" id="s-edb0047b41367fa114-b0359"><strong>资产或负债初始确认时产生的暂时性差异</strong></p>
-<p data-block-id="s-edb0047b41367fa114-b0360" data-translation-status="pending" id="s-edb0047b41367fa114-b0360"><img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-38c1850a084eb4f05ffe.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p data-block-id="s-edb0047b41367fa114-b0360" data-translation-status="pending" id="s-edb0047b41367fa114-b0360"><img alt="递延所得税初始确认豁免的判断（含等额暂时性差异测试）" data-translation-status="machine_translated" src="assets/zh/img-38c1850a084eb4f05ffe.svg"/></p>
 <p data-block-id="s-edb0047b41367fa114-b0361" data-translation-status="machine_translated" id="s-edb0047b41367fa114-b0361">IAS 12给出的一个例子是，某项资产的折旧不能在应纳税利润中扣除。假设主体拟通过使用收回该资产的价值，则该资产的计税基础为零。因此，在初始确认时产生一项等于该资产成本的应纳税暂时性差异。然而，该准则不允许确认递延所得税负债，因为该资产的初始确认并非企业合并的组成部分，既不影响会计利润也不影响应纳税利润，且不产生等额应纳税暂时性差异和可抵扣暂时性差异。此外，该资产计提折旧也不会导致确认递延所得税。</p>
 <p data-block-id="s-edb0047b41367fa114-b0362" data-translation-status="machine_translated" id="s-edb0047b41367fa114-b0362">禁止确认的依据是，如果确认一项递延所得税负债，则等额金额将必须计入财务状况表中资产的账面价值，或在初始确认日计入损益，而这将使财务报表"透明度降低"。[<a href="IAS%7C%7C12.22">IAS 12:22(c)</a>] 该例外基于务实考虑以及避免所讨论的特定财务报表影响的意愿，而非任何特定概念基础。该例外在对资产的部分或全部初始支出不允许税前扣除的司法管辖区具有特定影响。</p>
 <p data-block-id="s-edb0047b41367fa114-b0363" data-translation-status="machine_translated" id="s-edb0047b41367fa114-b0363">一项并非企业合并的交易可能导致初始确认一项资产和一项负债，且在交易发生时既不影响会计利润也不影响应税利润。例如，在租赁开始日，承租人通常确认一项租赁负债，并将相应金额作为使用权资产成本的一部分。取决于适用的税法，在此类交易中初始确认资产和负债时可能产生相等的应纳税暂时性差异和可抵扣暂时性差异。<a href="IAS%7C%7C12.15">IAS 12:15</a> 和 <a href="IAS%7C%7C12.24">24</a> 提供的豁免不适用于此类暂时性差异，主体应确认由此产生的任何递延所得税负债和资产。[<a href="IAS%7C%7C12.22A">IAS 12:22A</a>]</p>
@@ -6827,7 +6827,7 @@
 </ul>
 <p data-block-id="s-edb0047b41367fa114-b0383" data-translation-status="machine_translated" id="s-edb0047b41367fa114-b0383">IAS 12 禁止在其他任何情况下对资产或负债的初始确认确认递延所得税。[<a href="IAS%7C%7C12.22">IAS 12:22</a>] 以下流程图说明了这些规则。</p>
 <p data-block-id="s-edb0047b41367fa114-b0384" data-translation-status="machine_translated" id="s-edb0047b41367fa114-b0384"><strong>资产或负债初始确认时产生的暂时性差异</strong></p>
-<p data-block-id="s-edb0047b41367fa114-b0385" data-translation-status="pending" id="s-edb0047b41367fa114-b0385"><img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-42dc6a719ca3d3139846.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p data-block-id="s-edb0047b41367fa114-b0385" data-translation-status="pending" id="s-edb0047b41367fa114-b0385"><img alt="递延所得税初始确认豁免的判断" data-translation-status="machine_translated" src="assets/zh/img-42dc6a719ca3d3139846.svg"/></p>
 <p data-block-id="s-edb0047b41367fa114-b0386" data-translation-status="machine_translated" id="s-edb0047b41367fa114-b0386">IAS 12 给出的一个例子是，某项资产的折旧不能在应纳税利润中扣除。假设主体打算通过使用收回该资产的价值，则该资产的计税基础为零。因此，在初始确认时产生等于资产成本的应纳税暂时性差异。然而，该准则不允许确认递延所得税负债，因为资产的初始确认不是企业合并的一部分，并且不影响会计利润或应纳税利润。此外，因资产折旧不确认递延所得税。</p>
 <p data-block-id="s-edb0047b41367fa114-b0387" data-translation-status="machine_translated" id="s-edb0047b41367fa114-b0387">禁止确认的依据是，如果确认一项递延所得税负债，则等额金额将必须计入财务状况表中资产的账面价值，或在初始确认日计入损益，而这将使财务报表"透明度降低"。[<a href="IAS%7C%7C12.22">IAS 12:22(c)</a>] 该例外基于务实考虑以及避免所讨论的特定财务报表影响的意愿，而非任何特定概念基础。该例外在对资产的部分或全部初始支出不允许税前扣除的司法管辖区具有特定影响。</p>
 <a id="SL453125563-424989"></a><h3 data-block-id="s-edb0047b41367fa114-b0388" data-translation-status="machine_translated" id="s-edb0047b41367fa114-b0388">4.4.6.2 初始确认豁免的应用</h3>
@@ -7713,8 +7713,8 @@
 <p data-block-id="s-edb0047b41367fa114-b0707" data-translation-status="machine_translated" id="s-edb0047b41367fa114-b0707">在某些司法管辖区，指数化减免仅在出售时可用，且不影响可用于税务折旧的计税基础。因此，如果资产的预期收回方式（以及由此产生的与资产相关的递延所得税）基于使用，则不应考虑指数化减免。</p>
 <a id="SL453126644-424989"></a><h3 data-block-id="s-edb0047b41367fa114-b0708" data-translation-status="machine_translated" id="s-edb0047b41367fa114-b0708">4.5 递延所得税资产和负债的计量</h3>
 <h3 data-block-id="s-edb0047b41367fa114-b0709" data-translation-status="machine_translated" id="s-edb0047b41367fa114-b0709">4.5.1 递延所得税资产和负债的计算</h3>
-<p data-block-id="s-edb0047b41367fa114-b0710" data-translation-status="machine_translated" id="s-edb0047b41367fa114-b0710">为计算递延所得税资产或负债的金额，以下公式可能有用。<img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-23ebbe2e2600bb0f1e1e.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
-<p data-block-id="s-edb0047b41367fa114-b0711" data-translation-status="machine_translated" id="s-edb0047b41367fa114-b0711">递延所得税资产也可能产生于结转的未使用税务亏损和税收抵免。这些递延所得税资产的计算如下。<img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-dac68d147b1de37988e0.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p data-block-id="s-edb0047b41367fa114-b0710" data-translation-status="machine_translated" id="s-edb0047b41367fa114-b0710">为计算递延所得税资产或负债的金额，以下公式可能有用。<img alt="由暂时性差异计算递延所得税" data-translation-status="machine_translated" src="assets/zh/img-23ebbe2e2600bb0f1e1e.svg"/></p>
+<p data-block-id="s-edb0047b41367fa114-b0711" data-translation-status="machine_translated" id="s-edb0047b41367fa114-b0711">递延所得税资产也可能产生于结转的未使用税务亏损和税收抵免。这些递延所得税资产的计算如下。<img alt="由未利用税务亏损或税款抵免计算递延所得税资产" data-translation-status="machine_translated" src="assets/zh/img-dac68d147b1de37988e0.svg"/></p>
 <p data-block-id="s-edb0047b41367fa114-b0712" data-translation-status="machine_translated" id="s-edb0047b41367fa114-b0712">因此，一个重要考虑是应使用何种税率。这在<a href="#SL453126656-424989"><strong>4.5.2</strong></a>中讨论。</p>
 <a id="SL453126656-424989"></a><h3 data-block-id="s-edb0047b41367fa114-b0713" data-translation-status="machine_translated" id="s-edb0047b41367fa114-b0713">4.5.2 税率和法律</h3>
 <h3 data-block-id="s-edb0047b41367fa114-b0714" data-translation-status="machine_translated" id="s-edb0047b41367fa114-b0714">4.5.2.1 税率和法律——一般规定</h3>
@@ -10627,7 +10627,7 @@
 <p data-block-id="s-37d24bfb14ae5adb53-b0565" data-translation-status="machine_translated" id="s-37d24bfb14ae5adb53-b0565">5.13-3 由兄弟子公司缴纳的支柱二补足税——示例</p>
 <p data-block-id="s-37d24bfb14ae5adb53-b0566" data-translation-status="machine_translated" id="s-37d24bfb14ae5adb53-b0566"><a href="IAS%7C%7C12.4A">IAS 12:4A</a></p>
 <p data-block-id="s-37d24bfb14ae5adb53-b0567" data-translation-status="machine_translated" id="s-37d24bfb14ae5adb53-b0567">主体P是一家母公司，具有以下集团结构。</p>
-<p data-block-id="s-37d24bfb14ae5adb53-b0568" data-translation-status="pending" id="s-37d24bfb14ae5adb53-b0568"><img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-582161c073895aa7a831.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p data-block-id="s-37d24bfb14ae5adb53-b0568" data-translation-status="pending" id="s-37d24bfb14ae5adb53-b0568"><img alt="主体 P、X 和 Y 及各自的司法管辖区" data-translation-status="machine_translated" src="assets/zh/img-582161c073895aa7a831.svg"/></p>
 <p data-block-id="s-37d24bfb14ae5adb53-b0569" data-translation-status="machine_translated" id="s-37d24bfb14ae5adb53-b0569">主体P在尚未颁布支柱二立法的主管辖区P经营。主体X和主体Y是主体P的两家全资子公司。</p>
 <ul>
 <li data-block-id="s-37d24bfb14ae5adb53-b0570" data-translation-status="machine_translated" id="s-37d24bfb14ae5adb53-b0570">主体X在尚未颁布支柱二立法的低税管辖区经营。截至20X1年12月31日止年度，主体X的应纳税利润为CU100，其有效税率为10%。</li>

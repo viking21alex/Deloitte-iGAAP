@@ -223,7 +223,7 @@
 <p data-block-id="s-3c2bf3e9eb94d79408-b0162" data-translation-status="machine_translated" id="s-3c2bf3e9eb94d79408-b0162">3.2.4-2 持续经营披露要求——决策树</p>
 <p data-block-id="s-3c2bf3e9eb94d79408-b0163" data-translation-status="machine_translated" id="s-3c2bf3e9eb94d79408-b0163"><a href="IAS%7C%7C8.27G">IAS 8:27G</a></p>
 <p data-block-id="s-3c2bf3e9eb94d79408-b0164" data-translation-status="machine_translated" id="s-3c2bf3e9eb94d79408-b0164">IAS 8关于使用持续经营假设的披露要求汇总于下方决策树中。</p>
-<p data-block-id="s-3c2bf3e9eb94d79408-b0165" data-translation-status="pending" id="s-3c2bf3e9eb94d79408-b0165"><img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-a6ae98ae92dbb21f4ec9.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p data-block-id="s-3c2bf3e9eb94d79408-b0165" data-translation-status="pending" id="s-3c2bf3e9eb94d79408-b0165"><img alt="持续经营的编制基础及相关披露判断" data-translation-status="machine_translated" src="assets/zh/img-a6ae98ae92dbb21f4ec9.svg"/></p>
 <p data-block-id="s-3c2bf3e9eb94d79408-b0166" data-translation-status="machine_translated" id="s-3c2bf3e9eb94d79408-b0166">除上述详细要求外，主体还应考虑其所在司法管辖区的任何法律或法规中有关披露与其持续经营能力相关风险详情的要求。</p>
 <h3 data-block-id="s-3c2bf3e9eb94d79408-b0167" data-translation-status="machine_translated" id="s-3c2bf3e9eb94d79408-b0167">3.2.5 偏离持续经营基础</h3>
 <h3 data-block-id="s-3c2bf3e9eb94d79408-b0168" data-translation-status="machine_translated" id="s-3c2bf3e9eb94d79408-b0168">3.2.5.1 财务报表未按持续经营基础编制时要求的披露</h3>
@@ -1152,7 +1152,7 @@
 <p data-block-id="s-ce810e16d18616342d-b0094" data-translation-status="machine_translated" id="s-ce810e16d18616342d-b0094">3.2.4-2 持续经营披露要求——决策树</p>
 <p data-block-id="s-ce810e16d18616342d-b0095" data-translation-status="machine_translated" id="s-ce810e16d18616342d-b0095"><a href="IAS%7C%7C8.27G">IAS 8:27G</a></p>
 <p data-block-id="s-ce810e16d18616342d-b0096" data-translation-status="machine_translated" id="s-ce810e16d18616342d-b0096">IAS 8关于使用持续经营假设的披露要求汇总于下方决策树中。</p>
-<p data-block-id="s-ce810e16d18616342d-b0097" data-translation-status="pending" id="s-ce810e16d18616342d-b0097"><img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-a6ae98ae92dbb21f4ec9.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p data-block-id="s-ce810e16d18616342d-b0097" data-translation-status="pending" id="s-ce810e16d18616342d-b0097"><img alt="持续经营的编制基础及相关披露判断" data-translation-status="machine_translated" src="assets/zh/img-a6ae98ae92dbb21f4ec9.svg"/></p>
 <p data-block-id="s-ce810e16d18616342d-b0098" data-translation-status="machine_translated" id="s-ce810e16d18616342d-b0098">除上述详细要求外，主体还应考虑其所在司法管辖区的任何法律或法规中有关披露与其持续经营能力相关风险详情的要求。</p>
 <h3 data-block-id="s-ce810e16d18616342d-b0099" data-translation-status="machine_translated" id="s-ce810e16d18616342d-b0099">3.2.5 偏离持续经营基础</h3>
 <h3 data-block-id="s-ce810e16d18616342d-b0100" data-translation-status="machine_translated" id="s-ce810e16d18616342d-b0100">3.2.5.1 财务报表未按持续经营基础编制时要求的披露</h3>

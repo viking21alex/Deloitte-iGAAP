@@ -801,7 +801,7 @@
 <p data-block-id="s-9d8b288331bc436bd3-b0237" data-translation-status="machine_translated" id="s-9d8b288331bc436bd3-b0237">在修订后的终止确认披露要求最终确定后，理事会和FASB同意不再制定替代的终止确认模型。</p>
 <h3 data-block-id="s-9d8b288331bc436bd3-b0238" data-translation-status="machine_translated" id="s-9d8b288331bc436bd3-b0238">3.1
 IAS 39终止确认决策树</h3>
-<p data-block-id="s-9d8b288331bc436bd3-b0239" data-translation-status="machine_translated" id="s-9d8b288331bc436bd3-b0239">IAS 39提供了一个决策树，明确了终止确认测试的适用层级。[<a href="static_IAS%7C%7C39.AG36">IAS 39:AG36</a>] <img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-5571444ac499297f690e.gif"/><span class="image-pending-label">图片文字待翻译</span>该决策树的步骤在<a href="#SL453371395-425048"><strong>3.1.1</strong></a>至<a href="#SL453372163-425048"><strong>3.1.7</strong></a>中解释。</p>
+<p data-block-id="s-9d8b288331bc436bd3-b0239" data-translation-status="machine_translated" id="s-9d8b288331bc436bd3-b0239">IAS 39提供了一个决策树，明确了终止确认测试的适用层级。[<a href="static_IAS%7C%7C39.AG36">IAS 39:AG36</a>] <img alt="IAS 39 金融资产终止确认决策树：从合并子公司到持续涉入" data-translation-status="machine_translated" src="assets/zh/img-5571444ac499297f690e.svg"/>该决策树的步骤在<a href="#SL453371395-425048"><strong>3.1.1</strong></a>至<a href="#SL453372163-425048"><strong>3.1.7</strong></a>中解释。</p>
 <a id="SL453371395-425048"></a><h3 data-block-id="s-9d8b288331bc436bd3-b0240" data-translation-status="machine_translated" id="s-9d8b288331bc436bd3-b0240">3.1.1
 合并所有子公司</h3>
 <p data-block-id="s-9d8b288331bc436bd3-b0241" data-translation-status="machine_translated" id="s-9d8b288331bc436bd3-b0241">第一步是确定终止确认决定应在哪个层面应用——在母公司的单独财务报表中还是在合并财务报表中。当金融资产的终止确认在合并财务报表中应用时，报告主体必须首先按照IFRS 10 <em>合并财务报表</em>.
@@ -950,7 +950,7 @@ IAS 39终止确认决策树</h3>
 <p data-block-id="s-9d8b288331bc436bd3-b0369" data-translation-status="machine_translated" id="s-9d8b288331bc436bd3-b0369">理事会对有条件转让的观点将允许贸易应收款转让满足流转标准，即使存在一项承诺，例如，如果转让方因货物退回而向客户开具贷项通知单，则应补偿受让人。在此情况下，当受让人未从资产收取现金时，转让方有义务向受让人支付现金（参见<a href="#SL453371613-425048"><strong>3.1.5</strong></a>和<a href="#SL453373051-425048"><strong>3.7</strong></a>）。</p>
 <p data-block-id="s-9d8b288331bc436bd3-b0370" data-translation-status="pending" id="s-9d8b288331bc436bd3-b0370">【待翻译】<em>【待翻译】</em>【待翻译】<a href="GUID-AE49E5AD-BF1F-4558-B166-BFC75452AF33=1=en-US=.html#SL453344704-425052"><strong>4.1.5</strong>【待翻译】<strong>【待翻译】</strong> <strong>【待翻译】</strong></a>).</p>
 <a id="SL453371613-425048"></a><h3 data-block-id="s-9d8b288331bc436bd3-b0371" data-translation-status="machine_translated" id="s-9d8b288331bc436bd3-b0371">3.1.5 主体是否已转让资产所有权实质上全部的风险和报酬？</h3>
-<p data-block-id="s-9d8b288331bc436bd3-b0372" data-translation-status="machine_translated" id="s-9d8b288331bc436bd3-b0372">确定已转让资产的风险和报酬转移和保留的程度，对于确定转让的会计结果至关重要。保留的风险和报酬越大，继续确认的可能性就越大。风险和报酬转移的程度及其对会计结果的影响可如下图所示。<img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-28fd875963594614aa10.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p data-block-id="s-9d8b288331bc436bd3-b0372" data-translation-status="machine_translated" id="s-9d8b288331bc436bd3-b0372">确定已转让资产的风险和报酬转移和保留的程度，对于确定转让的会计结果至关重要。保留的风险和报酬越大，继续确认的可能性就越大。风险和报酬转移的程度及其对会计结果的影响可如下图所示。<img alt="按风险报酬和控制权判断转让方的会计处理" data-translation-status="machine_translated" src="assets/zh/img-28fd875963594614aa10.svg"/></p>
 <p data-block-id="s-9d8b288331bc436bd3-b0373" data-translation-status="machine_translated" id="s-9d8b288331bc436bd3-b0373">当主体转让金融资产所有权实质上全部的风险和报酬时，应终止确认该资产。主体可能须单独确认转让中产生或保留的任何权利和义务。[<a href="static_IAS%7C%7C39.20">IAS 39:20(a)</a>]</p>
 <p data-block-id="s-9d8b288331bc436bd3-b0374" data-translation-status="pending" id="s-9d8b288331bc436bd3-b0374"><img alt="图示" data-translation-status="not_required" src="assets/en/img-5cc0519db8323765a0fd.svg"/></p>
 <p data-block-id="s-9d8b288331bc436bd3-b0375" data-translation-status="machine_translated" id="s-9d8b288331bc436bd3-b0375">3.1.5-1 在评估已转让资产是否应终止确认时，风险和报酬测试背景下“实质上全部”的含义</p>
@@ -2443,7 +2443,7 @@ IAS 39终止确认决策树</h3>
 <li data-block-id="s-9d8b288331bc436bd3-b0930" data-translation-status="machine_translated" id="s-9d8b288331bc436bd3-b0930">该贷款于20X0年发放，并将于20X5年到期；以及</li>
 <li data-block-id="s-9d8b288331bc436bd3-b0931" data-translation-status="machine_translated" id="s-9d8b288331bc436bd3-b0931">利率为4%。</li>
 </ul>
-<p data-block-id="s-9d8b288331bc436bd3-b0932" data-translation-status="pending" id="s-9d8b288331bc436bd3-b0932"><img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-69eee6c9498a11265451.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p data-block-id="s-9d8b288331bc436bd3-b0932" data-translation-status="pending" id="s-9d8b288331bc436bd3-b0932"><img alt="原贷款和方案 A 至 D 的签订时间与利率" data-translation-status="machine_translated" src="assets/zh/img-69eee6c9498a11265451.svg"/></p>
 <p data-block-id="s-9d8b288331bc436bd3-b0933" data-translation-status="machine_translated" id="s-9d8b288331bc436bd3-b0933"><em><strong>示例A</strong></em></p>
 <p data-block-id="s-9d8b288331bc436bd3-b0934" data-translation-status="machine_translated" id="s-9d8b288331bc436bd3-b0934">在20X5年末，原贷款被续期/展期四年。新利率为5%。</p>
 <p data-block-id="s-9d8b288331bc436bd3-b0935" data-translation-status="machine_translated" id="s-9d8b288331bc436bd3-b0935">一般而言，当贷款于20X5年到期时，新的贷款安排应作为原贷款的终止确认处理，因为原贷款项下支付现金流量的合同义务于20X5年合同到期日终止。作为该原则的例外，如果展期是因借款人无法偿还而达成一致的，则该强制展期可能被视为原贷款的延续。</p>
@@ -4682,7 +4682,7 @@ IAS 39终止确认决策树</h3>
 <p data-block-id="s-5bd0af27f0513cbb1e-b0014" data-translation-status="machine_translated" id="s-5bd0af27f0513cbb1e-b0014">在修订后的终止确认披露要求最终确定后，理事会和FASB同意不再制定替代的终止确认模型。</p>
 <h3 data-block-id="s-5bd0af27f0513cbb1e-b0015" data-translation-status="machine_translated" id="s-5bd0af27f0513cbb1e-b0015">3.1
 IAS 39终止确认决策树</h3>
-<p data-block-id="s-5bd0af27f0513cbb1e-b0016" data-translation-status="machine_translated" id="s-5bd0af27f0513cbb1e-b0016">IAS 39提供了一个决策树，明确了终止确认测试的适用层级。[<a href="static_IAS%7C%7C39.AG36">IAS 39:AG36</a>] <img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-5571444ac499297f690e.gif"/><span class="image-pending-label">图片文字待翻译</span>该决策树的步骤在<a href="#SL453371395-425048"><strong>3.1.1</strong></a>至<a href="#SL453372163-425048"><strong>3.1.7</strong></a>中解释。</p>
+<p data-block-id="s-5bd0af27f0513cbb1e-b0016" data-translation-status="machine_translated" id="s-5bd0af27f0513cbb1e-b0016">IAS 39提供了一个决策树，明确了终止确认测试的适用层级。[<a href="static_IAS%7C%7C39.AG36">IAS 39:AG36</a>] <img alt="IAS 39 金融资产终止确认决策树：从合并子公司到持续涉入" data-translation-status="machine_translated" src="assets/zh/img-5571444ac499297f690e.svg"/>该决策树的步骤在<a href="#SL453371395-425048"><strong>3.1.1</strong></a>至<a href="#SL453372163-425048"><strong>3.1.7</strong></a>中解释。</p>
 <a id="SL453371395-425048"></a><h3 data-block-id="s-5bd0af27f0513cbb1e-b0017" data-translation-status="machine_translated" id="s-5bd0af27f0513cbb1e-b0017">3.1.1
 合并所有子公司</h3>
 <p data-block-id="s-5bd0af27f0513cbb1e-b0018" data-translation-status="machine_translated" id="s-5bd0af27f0513cbb1e-b0018">第一步是确定终止确认决定应在哪个层面应用——在母公司的单独财务报表中还是在合并财务报表中。当金融资产的终止确认在合并财务报表中应用时，报告主体必须首先按照IFRS 10 <em>合并财务报表</em>.
@@ -4831,7 +4831,7 @@ IAS 39终止确认决策树</h3>
 <p data-block-id="s-5bd0af27f0513cbb1e-b0146" data-translation-status="machine_translated" id="s-5bd0af27f0513cbb1e-b0146">理事会对有条件转让的观点将允许贸易应收款转让满足流转标准，即使存在一项承诺，例如，如果转让方因货物退回而向客户开具贷项通知单，则应补偿受让人。在此情况下，当受让人未从资产收取现金时，转让方有义务向受让人支付现金（参见<a href="#SL453371613-425048"><strong>3.1.5</strong></a>和<a href="#SL453373051-425048"><strong>3.7</strong></a>）。</p>
 <p data-block-id="s-5bd0af27f0513cbb1e-b0147" data-translation-status="pending" id="s-5bd0af27f0513cbb1e-b0147">【待翻译】<em>【待翻译】</em>【待翻译】<a href="GUID-AE49E5AD-BF1F-4558-B166-BFC75452AF33=1=en-US=.html#SL453344704-425052"><strong>4.1.5</strong>【待翻译】<strong>【待翻译】</strong> <strong>【待翻译】</strong></a>).</p>
 <a id="SL453371613-425048"></a><h3 data-block-id="s-5bd0af27f0513cbb1e-b0148" data-translation-status="machine_translated" id="s-5bd0af27f0513cbb1e-b0148">3.1.5 主体是否已转让资产所有权实质上全部的风险和报酬？</h3>
-<p data-block-id="s-5bd0af27f0513cbb1e-b0149" data-translation-status="machine_translated" id="s-5bd0af27f0513cbb1e-b0149">确定已转让资产的风险和报酬转移和保留的程度，对于确定转让的会计结果至关重要。保留的风险和报酬越大，继续确认的可能性就越大。风险和报酬转移的程度及其对会计结果的影响可如下图所示。<img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-28fd875963594614aa10.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p data-block-id="s-5bd0af27f0513cbb1e-b0149" data-translation-status="machine_translated" id="s-5bd0af27f0513cbb1e-b0149">确定已转让资产的风险和报酬转移和保留的程度，对于确定转让的会计结果至关重要。保留的风险和报酬越大，继续确认的可能性就越大。风险和报酬转移的程度及其对会计结果的影响可如下图所示。<img alt="按风险报酬和控制权判断转让方的会计处理" data-translation-status="machine_translated" src="assets/zh/img-28fd875963594614aa10.svg"/></p>
 <p data-block-id="s-5bd0af27f0513cbb1e-b0150" data-translation-status="machine_translated" id="s-5bd0af27f0513cbb1e-b0150">当主体转让金融资产所有权实质上全部的风险和报酬时，应终止确认该资产。主体可能须单独确认转让中产生或保留的任何权利和义务。[<a href="static_IAS%7C%7C39.20">IAS 39:20(a)</a>]</p>
 <p data-block-id="s-5bd0af27f0513cbb1e-b0151" data-translation-status="pending" id="s-5bd0af27f0513cbb1e-b0151"><img alt="图示" data-translation-status="not_required" src="assets/en/img-5cc0519db8323765a0fd.svg"/></p>
 <p data-block-id="s-5bd0af27f0513cbb1e-b0152" data-translation-status="machine_translated" id="s-5bd0af27f0513cbb1e-b0152">3.1.5-1 在评估已转让资产是否应终止确认时，风险和报酬测试背景下“实质上全部”的含义</p>
@@ -6332,7 +6332,7 @@ IAS 39终止确认决策树</h3>
 <li data-block-id="s-2d4e8052e4d010b2f1-b0047" data-translation-status="machine_translated" id="s-2d4e8052e4d010b2f1-b0047">该贷款于20X0年发放，并将于20X5年到期；以及</li>
 <li data-block-id="s-2d4e8052e4d010b2f1-b0048" data-translation-status="machine_translated" id="s-2d4e8052e4d010b2f1-b0048">利率为4%。</li>
 </ul>
-<p data-block-id="s-2d4e8052e4d010b2f1-b0049" data-translation-status="pending" id="s-2d4e8052e4d010b2f1-b0049"><img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-69eee6c9498a11265451.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p data-block-id="s-2d4e8052e4d010b2f1-b0049" data-translation-status="pending" id="s-2d4e8052e4d010b2f1-b0049"><img alt="原贷款和方案 A 至 D 的签订时间与利率" data-translation-status="machine_translated" src="assets/zh/img-69eee6c9498a11265451.svg"/></p>
 <p data-block-id="s-2d4e8052e4d010b2f1-b0050" data-translation-status="machine_translated" id="s-2d4e8052e4d010b2f1-b0050"><em><strong>示例A</strong></em></p>
 <p data-block-id="s-2d4e8052e4d010b2f1-b0051" data-translation-status="machine_translated" id="s-2d4e8052e4d010b2f1-b0051">在20X5年末，原贷款被续期/展期四年。新利率为5%。</p>
 <p data-block-id="s-2d4e8052e4d010b2f1-b0052" data-translation-status="machine_translated" id="s-2d4e8052e4d010b2f1-b0052">一般而言，当贷款于20X5年到期时，新的贷款安排应作为原贷款的终止确认处理，因为原贷款项下支付现金流量的合同义务于20X5年合同到期日终止。作为该原则的例外，如果展期是因借款人无法偿还而达成一致的，则该强制展期可能被视为原贷款的延续。</p>

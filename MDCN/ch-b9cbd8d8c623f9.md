@@ -2468,7 +2468,7 @@ IAS 32和IFRS 9中金融负债与权益分类要求的近期修订</h3>
 <li data-block-id="s-fcae237dc2c2b4558f-b1191" data-translation-status="machine_translated" id="s-fcae237dc2c2b4558f-b1191">对于以现金（或其他金融资产）购买自身权益的义务，即使该义务以持有人行使向主体出售股份的权利为条件，且尽管合同本身可能是一项权益工具（因为其只能通过主体交付固定金额现金换取固定数量自身股份来结算），仍须确认金融负债；[<a href="IAS%7C%7C32.23">IAS 32:23</a>] 以及</li>
 <li data-block-id="s-fcae237dc2c2b4558f-b1192" data-translation-status="machine_translated" id="s-fcae237dc2c2b4558f-b1192">当基础权益工具符合根据IAS 32的<a href="IAS%7C%7C32.16A">IAS 32:16A</a>和<a href="IAS%7C%7C32.16B">16B</a>（可回售工具）或<a href="IAS%7C%7C32.16C">IAS 32:16C</a>和<a href="IAS%7C%7C32.16D">16D</a>（仅在清算时对主体施加向另一方交付主体净资产按比例份额的义务的工具）的权益分类要求时，自身权益的衍生工具不能分类为权益。[<a href="IAS%7C%7C32.22A">IAS 32:22A</a>]</li>
 </ul>
-<p data-block-id="s-fcae237dc2c2b4558f-b1193" data-translation-status="pending" id="s-fcae237dc2c2b4558f-b1193"><img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-b0ad6caf9292888e3ee3.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p data-block-id="s-fcae237dc2c2b4558f-b1193" data-translation-status="pending" id="s-fcae237dc2c2b4558f-b1193"><img alt="自身权益衍生工具分类为金融负债、衍生工具或权益的决策树" data-translation-status="machine_translated" src="assets/zh/img-b0ad6caf9292888e3ee3.svg"/></p>
 <p data-block-id="s-fcae237dc2c2b4558f-b1194" data-translation-status="machine_translated" id="s-fcae237dc2c2b4558f-b1194">下表说明了IAS 32对不同结算机制的自身权益衍生工具的应用。结算机制描述如下。</p>
 <ol>
 <li data-block-id="s-fcae237dc2c2b4558f-b1195" data-translation-status="machine_translated" id="s-fcae237dc2c2b4558f-b1195"><em><strong>净额现金结算。</strong></em>当一方的净收益/损失以现金结算且不交换股份时。</li>
@@ -6278,7 +6278,7 @@ IAS 32和IFRS 9中金融负债与权益分类要求的近期修订</h3>
 <li data-block-id="s-a73d1e348dfa77ebd9-b0256" data-translation-status="machine_translated" id="s-a73d1e348dfa77ebd9-b0256">对于以现金（或其他金融资产）购买自身权益的义务，即使该义务以持有人行使向主体出售股份的权利为条件，且尽管合同本身可能是一项权益工具（因为其只能通过主体交付固定金额现金换取固定数量自身股份来结算），仍须确认金融负债；[<a href="IAS%7C%7C32.23">IAS 32:23</a>] 以及</li>
 <li data-block-id="s-a73d1e348dfa77ebd9-b0257" data-translation-status="machine_translated" id="s-a73d1e348dfa77ebd9-b0257">当基础权益工具符合根据IAS 32的<a href="IAS%7C%7C32.16A">IAS 32:16A</a>和<a href="IAS%7C%7C32.16B">16B</a>（可回售工具）或<a href="IAS%7C%7C32.16C">IAS 32:16C</a>和<a href="IAS%7C%7C32.16D">16D</a>（仅在清算时对主体施加向另一方交付主体净资产按比例份额的义务的工具）的权益分类要求时，自身权益的衍生工具不能分类为权益。[<a href="IAS%7C%7C32.22A">IAS 32:22A</a>]</li>
 </ul>
-<p data-block-id="s-a73d1e348dfa77ebd9-b0258" data-translation-status="pending" id="s-a73d1e348dfa77ebd9-b0258"><img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-b0ad6caf9292888e3ee3.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p data-block-id="s-a73d1e348dfa77ebd9-b0258" data-translation-status="pending" id="s-a73d1e348dfa77ebd9-b0258"><img alt="自身权益衍生工具分类为金融负债、衍生工具或权益的决策树" data-translation-status="machine_translated" src="assets/zh/img-b0ad6caf9292888e3ee3.svg"/></p>
 <p data-block-id="s-a73d1e348dfa77ebd9-b0259" data-translation-status="machine_translated" id="s-a73d1e348dfa77ebd9-b0259">下表说明了IAS 32对不同结算机制的自身权益衍生工具的应用。结算机制描述如下。</p>
 <ol>
 <li data-block-id="s-a73d1e348dfa77ebd9-b0260" data-translation-status="machine_translated" id="s-a73d1e348dfa77ebd9-b0260"><em><strong>净额现金结算。</strong></em>当一方的净收益/损失以现金结算且不交换股份时。</li>

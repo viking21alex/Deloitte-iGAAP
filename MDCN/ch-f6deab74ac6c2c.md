@@ -743,7 +743,7 @@
 </ul>
 <a id="SL453161131-424993"></a><h3 data-block-id="s-ee73ad3589d596cd27-b0510" data-translation-status="machine_translated" id="s-ee73ad3589d596cd27-b0510">4.5 总结流程图</h3>
 <p data-block-id="s-ee73ad3589d596cd27-b0511" data-translation-status="machine_translated" id="s-ee73ad3589d596cd27-b0511">以下流程图转载自IFRS 16，总结了评估合同是否为租赁或包含租赁所涉及的步骤。[<a href="IFRS%7C%7C16.B31">IFRS 16:B31</a>]</p>
-<p data-block-id="s-ee73ad3589d596cd27-b0512" data-translation-status="machine_translated" id="s-ee73ad3589d596cd27-b0512">虽然流程图可能表明租赁识别评估由一系列顺序步骤组成，但并非总是需要按顺序完成每个步骤来评估租赁的存在。如果评估表明三项标准中的任何一项未满足，则租赁的定义未满足，无需评估其他两项标准。<img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-635b0d622a63645f9387.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p data-block-id="s-ee73ad3589d596cd27-b0512" data-translation-status="machine_translated" id="s-ee73ad3589d596cd27-b0512">虽然流程图可能表明租赁识别评估由一系列顺序步骤组成，但并非总是需要按顺序完成每个步骤来评估租赁的存在。如果评估表明三项标准中的任何一项未满足，则租赁的定义未满足，无需评估其他两项标准。<img alt="IFRS 16 租赁识别流程：已识别资产、经济利益、主导使用权与既定用途" data-translation-status="machine_translated" src="assets/zh/img-635b0d622a63645f9387.svg"/></p>
 <a id="SL453161138-424993"></a><h3 data-block-id="s-ee73ad3589d596cd27-b0513" data-translation-status="machine_translated" id="s-ee73ad3589d596cd27-b0513">4.6 示例说明</h3>
 <p data-block-id="s-ee73ad3589d596cd27-b0514" data-translation-status="machine_translated" id="s-ee73ad3589d596cd27-b0514">IFRS 16 随附的示例说明包含 10 个示例，说明主体如何确定一项合同是否为或包含租赁。下表以表格形式汇总了这些示例，每个示例均突出显示了合同是否为或包含租赁的关键决定因素。各示例的完整详情请参阅 IFRS 16 随附示例说明的全文。[<a href="IFRS%7C%7C16.IE2">IFRS 16:IE2</a>]</p>
 <table>
@@ -3884,7 +3884,7 @@
 <p data-block-id="s-ee73ad3589d596cd27-b2380" data-translation-status="machine_translated" id="s-ee73ad3589d596cd27-b2380">主体 A 在其财务状况表中以账面金额 8,000 货币单位持有船舶。主体 A 签订合同，以船舶的公允价值 13,000 货币单位将其处置给主体 B。同时，主体 A 签订合同，从主体 B 处租回该船舶，租期 20 年，每年年初支付年度租赁付款额 900 货币单位。租赁内含利率为 5%，年度租赁付款额的净现值为 11,777 货币单位。租赁付款额被视为按市场条款确定。船舶转让给主体 B 被确定为满足 IFRS 15 中作为销售进行会计处理的要求。</p>
 <p data-block-id="s-ee73ad3589d596cd27-b2381" data-translation-status="machine_translated" id="s-ee73ad3589d596cd27-b2381"><strong>主体 A（卖方兼承租人）的会计处理</strong></p>
 <p data-block-id="s-ee73ad3589d596cd27-b2382" data-translation-status="machine_translated" id="s-ee73ad3589d596cd27-b2382">主体 A 确认终止确认标的资产（船舶）并确认取得使用权资产（在租赁期内使用船舶的权利）。</p>
-<p data-block-id="s-ee73ad3589d596cd27-b2383" data-translation-status="machine_translated" id="s-ee73ad3589d596cd27-b2383">主体 A 确认的使用权资产为与所保留使用权相关的原账面价值比例。该比例计算如下。<img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-3e86b0f11eb22f9d3a04.png"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p data-block-id="s-ee73ad3589d596cd27-b2383" data-translation-status="machine_translated" id="s-ee73ad3589d596cd27-b2383">主体 A 确认的使用权资产为与所保留使用权相关的原账面价值比例。该比例计算如下。<img alt="售后租回：租赁付款额折现值除以船舶公允价值等于 0.906" data-translation-status="machine_translated" src="assets/zh/img-3e86b0f11eb22f9d3a04.svg"/></p>
 <p data-block-id="s-ee73ad3589d596cd27-b2384" data-translation-status="machine_translated" id="s-ee73ad3589d596cd27-b2384">因此，使用权资产计算为 CU7,248（CU8,000（船舶的原账面价值）× 0.906）。</p>
 <p data-block-id="s-ee73ad3589d596cd27-b2385" data-translation-status="machine_translated" id="s-ee73ad3589d596cd27-b2385">向主体 B 出售船舶的总收益为 CU5,000（售价 CU13,000 − 账面价值 CU8,000），其中：</p>
 <ul>
@@ -5186,7 +5186,7 @@
 </ul>
 <a id="SL453161131-424993"></a><h3 data-block-id="s-596f38646af7b4f1e2-b0381" data-translation-status="machine_translated" id="s-596f38646af7b4f1e2-b0381">4.5 总结流程图</h3>
 <p data-block-id="s-596f38646af7b4f1e2-b0382" data-translation-status="machine_translated" id="s-596f38646af7b4f1e2-b0382">以下流程图转载自IFRS 16，总结了评估合同是否为租赁或包含租赁所涉及的步骤。[<a href="IFRS%7C%7C16.B31">IFRS 16:B31</a>]</p>
-<p data-block-id="s-596f38646af7b4f1e2-b0383" data-translation-status="machine_translated" id="s-596f38646af7b4f1e2-b0383">虽然流程图可能表明租赁识别评估由一系列顺序步骤组成，但并非总是需要按顺序完成每个步骤来评估租赁的存在。如果评估表明三项标准中的任何一项未满足，则租赁的定义未满足，无需评估其他两项标准。<img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-635b0d622a63645f9387.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p data-block-id="s-596f38646af7b4f1e2-b0383" data-translation-status="machine_translated" id="s-596f38646af7b4f1e2-b0383">虽然流程图可能表明租赁识别评估由一系列顺序步骤组成，但并非总是需要按顺序完成每个步骤来评估租赁的存在。如果评估表明三项标准中的任何一项未满足，则租赁的定义未满足，无需评估其他两项标准。<img alt="IFRS 16 租赁识别流程：已识别资产、经济利益、主导使用权与既定用途" data-translation-status="machine_translated" src="assets/zh/img-635b0d622a63645f9387.svg"/></p>
 <a id="SL453161138-424993"></a><h3 data-block-id="s-596f38646af7b4f1e2-b0384" data-translation-status="machine_translated" id="s-596f38646af7b4f1e2-b0384">4.6 示例说明</h3>
 <p data-block-id="s-596f38646af7b4f1e2-b0385" data-translation-status="machine_translated" id="s-596f38646af7b4f1e2-b0385">IFRS 16 随附的示例说明包含 10 个示例，说明主体如何确定一项合同是否为或包含租赁。下表以表格形式汇总了这些示例，每个示例均突出显示了合同是否为或包含租赁的关键决定因素。各示例的完整详情请参阅 IFRS 16 随附示例说明的全文。[<a href="IFRS%7C%7C16.IE2">IFRS 16:IE2</a>]</p>
 <table>
@@ -8408,7 +8408,7 @@
 <p data-block-id="s-c410f1b96e832e45e5-b0018" data-translation-status="machine_translated" id="s-c410f1b96e832e45e5-b0018">主体 A 在其财务状况表中以账面金额 8,000 货币单位持有船舶。主体 A 签订合同，以船舶的公允价值 13,000 货币单位将其处置给主体 B。同时，主体 A 签订合同，从主体 B 处租回该船舶，租期 20 年，每年年初支付年度租赁付款额 900 货币单位。租赁内含利率为 5%，年度租赁付款额的净现值为 11,777 货币单位。租赁付款额被视为按市场条款确定。船舶转让给主体 B 被确定为满足 IFRS 15 中作为销售进行会计处理的要求。</p>
 <p data-block-id="s-c410f1b96e832e45e5-b0019" data-translation-status="machine_translated" id="s-c410f1b96e832e45e5-b0019"><strong>主体 A（卖方兼承租人）的会计处理</strong></p>
 <p data-block-id="s-c410f1b96e832e45e5-b0020" data-translation-status="machine_translated" id="s-c410f1b96e832e45e5-b0020">主体 A 确认终止确认标的资产（船舶）并确认取得使用权资产（在租赁期内使用船舶的权利）。</p>
-<p data-block-id="s-c410f1b96e832e45e5-b0021" data-translation-status="machine_translated" id="s-c410f1b96e832e45e5-b0021">主体 A 确认的使用权资产为与所保留使用权相关的原账面价值比例。该比例计算如下。<img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-3e86b0f11eb22f9d3a04.png"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p data-block-id="s-c410f1b96e832e45e5-b0021" data-translation-status="machine_translated" id="s-c410f1b96e832e45e5-b0021">主体 A 确认的使用权资产为与所保留使用权相关的原账面价值比例。该比例计算如下。<img alt="售后租回：租赁付款额折现值除以船舶公允价值等于 0.906" data-translation-status="machine_translated" src="assets/zh/img-3e86b0f11eb22f9d3a04.svg"/></p>
 <p data-block-id="s-c410f1b96e832e45e5-b0022" data-translation-status="machine_translated" id="s-c410f1b96e832e45e5-b0022">因此，使用权资产计算为 CU7,248（CU8,000（船舶的原账面价值）× 0.906）。</p>
 <p data-block-id="s-c410f1b96e832e45e5-b0023" data-translation-status="machine_translated" id="s-c410f1b96e832e45e5-b0023">向主体 B 出售船舶的总收益为 CU5,000（售价 CU13,000 − 账面价值 CU8,000），其中：</p>
 <ul>

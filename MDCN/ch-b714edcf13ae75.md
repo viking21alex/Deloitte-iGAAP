@@ -144,9 +144,9 @@
 </ul>
 <p data-block-id="s-562013c902722070f0-b0111" data-translation-status="machine_translated" id="s-562013c902722070f0-b0111">该重组如下图所示。</p>
 <p data-block-id="s-562013c902722070f0-b0112" data-translation-status="machine_translated" id="s-562013c902722070f0-b0112"><em><strong>重组前</strong></em></p>
-<p data-block-id="s-562013c902722070f0-b0113" data-translation-status="pending" id="s-562013c902722070f0-b0113"><img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-9cbe157b4d903584e8a2.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p data-block-id="s-562013c902722070f0-b0113" data-translation-status="pending" id="s-562013c902722070f0-b0113"><img alt="母公司 P 与三个子公司的直接持股结构" data-translation-status="machine_translated" src="assets/zh/img-9cbe157b4d903584e8a2.svg"/></p>
 <p data-block-id="s-562013c902722070f0-b0114" data-translation-status="machine_translated" id="s-562013c902722070f0-b0114"><em><strong>重组后</strong></em></p>
-<p data-block-id="s-562013c902722070f0-b0115" data-translation-status="pending" id="s-562013c902722070f0-b0115"><img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-f7affa771f7fa8ca46f9.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p data-block-id="s-562013c902722070f0-b0115" data-translation-status="pending" id="s-562013c902722070f0-b0115"><img alt="通过两家新设公司持有三个子公司的结构" data-translation-status="machine_translated" src="assets/zh/img-f7affa771f7fa8ca46f9.svg"/></p>
 <p data-block-id="s-562013c902722070f0-b0116" data-translation-status="machine_translated" id="s-562013c902722070f0-b0116">Newco X 和 Newco Y 在其单独财务报表中，应按照 <a href="IAS%7C%7C27.10">IAS 27:10(a)</a> 以成本计量对子公司的投资。</p>
 <p data-block-id="s-562013c902722070f0-b0117" data-translation-status="machine_translated" id="s-562013c902722070f0-b0117">在其单独财务报表中，Newco X 应按照 <a href="IAS%7C%7C27.14">IAS 27:14</a> 计量其对子公司 1 投资的成本。然而，就 Newco Y 而言，该重组不符合 <a href="IAS%7C%7C27.14">IAS 27:14</a> 中的条件；因此，Newco Y 不得按照 <a href="IAS%7C%7C27.14">IAS 27:14</a> 计量其对子公司 2 和子公司 3 投资的成本。</p>
 <p data-block-id="s-562013c902722070f0-b0118" data-translation-status="machine_translated" id="s-562013c902722070f0-b0118">设立 Newco X 和 Newco Y 的重组应根据 <a href="IAS%7C%7C27.14">IAS 27:14</a> 的规定进行评估，该规定在本情形中适用，因为被 Newco X（即子公司 1）和 Newco Y（即子公司 2 和子公司 3）收购的实体本身不是母公司。</p>
@@ -692,9 +692,9 @@
 </ul>
 <p data-block-id="s-e0b2d101b6031de9de-b0089" data-translation-status="machine_translated" id="s-e0b2d101b6031de9de-b0089">该重组如下图所示。</p>
 <p data-block-id="s-e0b2d101b6031de9de-b0090" data-translation-status="machine_translated" id="s-e0b2d101b6031de9de-b0090"><em><strong>重组前</strong></em></p>
-<p data-block-id="s-e0b2d101b6031de9de-b0091" data-translation-status="pending" id="s-e0b2d101b6031de9de-b0091"><img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-9cbe157b4d903584e8a2.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p data-block-id="s-e0b2d101b6031de9de-b0091" data-translation-status="pending" id="s-e0b2d101b6031de9de-b0091"><img alt="母公司 P 与三个子公司的直接持股结构" data-translation-status="machine_translated" src="assets/zh/img-9cbe157b4d903584e8a2.svg"/></p>
 <p data-block-id="s-e0b2d101b6031de9de-b0092" data-translation-status="machine_translated" id="s-e0b2d101b6031de9de-b0092"><em><strong>重组后</strong></em></p>
-<p data-block-id="s-e0b2d101b6031de9de-b0093" data-translation-status="pending" id="s-e0b2d101b6031de9de-b0093"><img alt="图片文字待翻译" data-translation-status="pending" src="assets/en/img-f7affa771f7fa8ca46f9.gif"/><span class="image-pending-label">图片文字待翻译</span></p>
+<p data-block-id="s-e0b2d101b6031de9de-b0093" data-translation-status="pending" id="s-e0b2d101b6031de9de-b0093"><img alt="通过两家新设公司持有三个子公司的结构" data-translation-status="machine_translated" src="assets/zh/img-f7affa771f7fa8ca46f9.svg"/></p>
 <p data-block-id="s-e0b2d101b6031de9de-b0094" data-translation-status="machine_translated" id="s-e0b2d101b6031de9de-b0094">Newco X 和 Newco Y 在其单独财务报表中，应按照 <a href="IAS%7C%7C27.10">IAS 27:10(a)</a> 以成本计量对子公司的投资。</p>
 <p data-block-id="s-e0b2d101b6031de9de-b0095" data-translation-status="machine_translated" id="s-e0b2d101b6031de9de-b0095">在其单独财务报表中，Newco X 应按照 <a href="IAS%7C%7C27.14">IAS 27:14</a> 计量其对子公司 1 投资的成本。然而，就 Newco Y 而言，该重组不符合 <a href="IAS%7C%7C27.14">IAS 27:14</a> 中的条件；因此，Newco Y 不得按照 <a href="IAS%7C%7C27.14">IAS 27:14</a> 计量其对子公司 2 和子公司 3 投资的成本。</p>
 <p data-block-id="s-e0b2d101b6031de9de-b0096" data-translation-status="machine_translated" id="s-e0b2d101b6031de9de-b0096">设立 Newco X 和 Newco Y 的重组应根据 <a href="IAS%7C%7C27.14">IAS 27:14</a> 的规定进行评估，该规定在本情形中适用，因为被 Newco X（即子公司 1）和 Newco Y（即子公司 2 和子公司 3）收购的实体本身不是母公司。</p>
